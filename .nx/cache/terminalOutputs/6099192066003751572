@@ -1,0 +1,13 @@
+[2m> [22mnode --no-warnings=ExperimentalWarning --loader ts-node/esm ./scripts/modifyTradingApiTypes.mts
+
+Added property gasStrategies to ApprovalRequest
+Added property gasStrategies to CreateSendRequest
+Added property gasStrategies to CreateSwapRequest
+Added property gasStrategies to QuoteRequest
+Added property gasEstimates to ApprovalResponse
+Added property gasEstimates to CreateSwapResponse
+Added property gasEstimates to CreateSendResponse
+Added property gasEstimates to ClassicQuote
+Added enum member JUPITER = "JUPITER" to Routing
+Added enum member CHAINED = "CHAINED" to Routing
+Trading API types have been updated

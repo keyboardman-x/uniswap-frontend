@@ -1,0 +1,21 @@
+{
+  "run": {
+    "command": "nx ajv web",
+    "startTime": "2025-12-15T04:34:25.254Z",
+    "endTime": "2025-12-15T04:34:25.527Z",
+    "inner": false
+  },
+  "tasks": [
+    {
+      "taskId": "@universe/web:ajv",
+      "target": "ajv",
+      "projectName": "@universe/web",
+      "hash": "18134154788082357926",
+      "startTime": "2025-12-15T04:34:25.299Z",
+      "endTime": "2025-12-15T04:34:25.525Z",
+      "params": "",
+      "cacheStatus": "cache-miss",
+      "status": 0
+    }
+  ]
+}

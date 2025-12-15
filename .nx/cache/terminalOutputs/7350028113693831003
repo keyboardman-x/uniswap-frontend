@@ -1,0 +1,2 @@
+[2m> [22mopenapi --input ./src/clients/trading/api.json --output ./src/clients/trading/__generated__ --useOptions --exportServices true --exportModels true
+

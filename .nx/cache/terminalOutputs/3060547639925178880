@@ -1,0 +1,14 @@
+[2m> [22mbun ajv
+
+[0m[2m[35m$[0m [2m[1mnx ajv web[0m
+
+[2m> [22m[2mnx run[22m @universe/web:ajv
+
+[2m> [22mbun run scripts/compile-ajv-validators.js
+
+
+
+
+[0m[7m[1m[32m NX [39m[22m[27m[0m  [32mSuccessfully ran target [1majv[22m for project @universe/web[39m
+
+

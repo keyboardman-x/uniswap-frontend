@@ -1,0 +1,5433 @@
+{
+  "nodes": {
+    "@universe/<%= name %>": {
+      "name": "@universe/<%= name %>",
+      "type": "lib",
+      "data": {
+        "root": "tools/uniswap-nx/src/generators/package/files",
+        "projectType": "library",
+        "targets": {
+          "typecheck": {
+            "dependsOn": [
+              "prepare",
+              "^typecheck"
+            ],
+            "cache": true,
+            "inputs": [
+              "{projectRoot}/package.json",
+              "{workspaceRoot}/config/tsconfig/app.json",
+              "{workspaceRoot}/tsconfig.base.json",
+              "{projectRoot}/tsconfig.json",
+              "{projectRoot}/src/**/*.ts",
+              "{projectRoot}/src/**/*.tsx",
+              "{projectRoot}/src/**/*.json",
+              {
+                "dependentTasksOutputFiles": "**/*.d.ts"
+              }
+            ],
+            "outputs": [],
+            "syncGenerators": [
+              "@nx/js:typescript-sync"
+            ],
+            "metadata": {
+              "technologies": [
+                "typescript"
+              ],
+              "description": "Runs type-checking for the project.",
+              "help": {
+                "command": "npx tsc --build --help",
+                "example": {
+                  "args": [
+                    "--force"
+                  ]
+                }
+              }
+            },
+            "executor": "nx:run-commands",
+            "options": {
+              "cwd": "tools/uniswap-nx/src/generators/package/files",
+              "command": "NODE_OPTIONS=--max_old_space_size=8192 tsc -b"
+            },
+            "configurations": {},
+            "parallelism": true
+          },
+          "lint:biome": {
+            "configurations": {},
+            "options": {
+              "cwd": "tools/uniswap-nx/src/generators/package/files",
+              "command": "biome check --error-on-warnings ."
+            },
+            "parallelism": true,
+            "dependsOn": [
+              "@uniswap/biome-config:prepare"
+            ],
+            "executor": "nx:run-commands"
+          },
+          "lint:biome:fix": {
+            "configurations": {},
+            "options": {
+              "cwd": "tools/uniswap-nx/src/generators/package/files",
+              "command": "biome check . --write"
+            },
+            "parallelism": true,
+            "dependsOn": [
+              "@uniswap/biome-config:prepare"
+            ],
+            "executor": "nx:run-commands"
+          },
+          "lint:eslint": {
+            "configurations": {},
+            "options": {
+              "cwd": "tools/uniswap-nx/src/generators/package/files",
+              "command": "eslint . --ext ts,tsx --max-warnings=0"
+            },
+            "parallelism": true,
+            "executor": "nx:run-commands"
+          },
+          "lint:eslint:fix": {
+            "configurations": {},
+            "options": {
+              "cwd": "tools/uniswap-nx/src/generators/package/files",
+              "command": "eslint . --ext ts,tsx --fix"
+            },
+            "parallelism": true,
+            "executor": "nx:run-commands"
+          },
+          "lint": {
+            "configurations": {},
+            "options": {},
+            "parallelism": true,
+            "executor": "nx:noop",
+            "dependsOn": [
+              "typecheck",
+              "check:circular",
+              "lint:eslint",
+              "lint:biome"
+            ],
+            "inputs": [
+              "default"
+            ],
+            "cache": true
+          },
+          "lint:fix": {
+            "configurations": {},
+            "options": {},
+            "parallelism": true,
+            "executor": "nx:noop",
+            "dependsOn": [
+              "lint:biome:fix",
+              "lint:eslint:fix"
+            ],
+            "cache": false
+          }
+        },
+        "name": "@universe/<%= name %>",
+        "includedScripts": [],
+        "tags": [
+          "npm:private"
+        ],
+        "metadata": {
+          "targetGroups": {},
+          "js": {
+            "packageName": "@universe/<%= name %>",
+            "packageMain": "src/index.ts",
+            "isInPackageManagerWorkspaces": false
+          }
+        },
+        "$schema": "<%= relativePathToRoot %>/node_modules/nx/schemas/project-schema.json",
+        "sourceRoot": "packages/<%= name %>/src",
+        "implicitDependencies": []
+      }
+    },
+    "@uniswap/eslint-config": {
+      "name": "@uniswap/eslint-config",
+      "type": "lib",
+      "data": {
+        "root": "packages/eslint-config",
+        "name": "@uniswap/eslint-config",
+        "includedScripts": [],
+        "projectType": "library",
+        "tags": [
+          "npm:public"
+        ],
+        "metadata": {
+          "targetGroups": {},
+          "description": "Uniswap ESLint config",
+          "js": {
+            "packageName": "@uniswap/eslint-config",
+            "packageMain": "base.js",
+            "isInPackageManagerWorkspaces": true
+          }
+        },
+        "targets": {
+          "nx-release-publish": {
+            "executor": "@nx/js:release-publish",
+            "dependsOn": [
+              "^nx-release-publish"
+            ],
+            "options": {},
+            "configurations": {},
+            "parallelism": true
+          },
+          "lint:biome": {
+            "configurations": {},
+            "options": {
+              "cwd": "packages/eslint-config",
+              "command": "biome check --error-on-warnings ."
+            },
+            "parallelism": true,
+            "dependsOn": [
+              "@uniswap/biome-config:prepare"
+            ],
+            "executor": "nx:run-commands"
+          },
+          "lint:biome:fix": {
+            "configurations": {},
+            "options": {
+              "cwd": "packages/eslint-config",
+              "command": "biome check . --write"
+            },
+            "parallelism": true,
+            "dependsOn": [
+              "@uniswap/biome-config:prepare"
+            ],
+            "executor": "nx:run-commands"
+          },
+          "lint:eslint": {
+            "executor": "nx:run-commands",
+            "options": {
+              "command": "eslint . --ext ts,tsx,js,jsx --max-warnings=0",
+              "cwd": "packages/eslint-config"
+            },
+            "configurations": {},
+            "parallelism": true
+          },
+          "lint:eslint:fix": {
+            "executor": "nx:run-commands",
+            "options": {
+              "command": "eslint . --ext ts,tsx,js,jsx --fix",
+              "cwd": "packages/eslint-config"
+            },
+            "configurations": {},
+            "parallelism": true
+          },
+          "lint": {
+            "configurations": {},
+            "options": {},
+            "parallelism": true,
+            "executor": "nx:noop",
+            "dependsOn": [
+              "typecheck",
+              "check:circular",
+              "lint:eslint",
+              "lint:biome"
+            ],
+            "inputs": [
+              "default"
+            ],
+            "cache": true
+          },
+          "lint:fix": {
+            "configurations": {},
+            "options": {},
+            "parallelism": true,
+            "executor": "nx:noop",
+            "dependsOn": [
+              "lint:biome:fix",
+              "lint:eslint:fix"
+            ],
+            "cache": false
+          },
+          "test": {
+            "options": {
+              "cwd": "packages/eslint-config",
+              "command": "jest"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true,
+            "dependsOn": [
+              "^prepare"
+            ],
+            "inputs": [
+              "sourceFiles",
+              "^production",
+              "{projectRoot}/**/*.test.*",
+              "{projectRoot}/**/*.spec.*"
+            ],
+            "cache": true
+          }
+        },
+        "implicitDependencies": []
+      }
+    },
+    "@universe/notifications": {
+      "name": "@universe/notifications",
+      "type": "lib",
+      "data": {
+        "root": "packages/notifications",
+        "projectType": "library",
+        "targets": {
+          "typecheck": {
+            "dependsOn": [
+              "prepare",
+              "^typecheck"
+            ],
+            "cache": true,
+            "inputs": [
+              "{projectRoot}/package.json",
+              "{workspaceRoot}/config/tsconfig/app.json",
+              "{workspaceRoot}/tsconfig.base.json",
+              "{projectRoot}/tsconfig.json",
+              "{projectRoot}/src/**/*.ts",
+              "{projectRoot}/src/**/*.tsx",
+              "{projectRoot}/src/**/*.json",
+              {
+                "dependentTasksOutputFiles": "**/*.d.ts"
+              }
+            ],
+            "outputs": [],
+            "syncGenerators": [
+              "@nx/js:typescript-sync"
+            ],
+            "metadata": {
+              "technologies": [
+                "typescript"
+              ],
+              "description": "Runs type-checking for the project.",
+              "help": {
+                "command": "npx tsc --build --help",
+                "example": {
+                  "args": [
+                    "--force"
+                  ]
+                }
+              }
+            },
+            "executor": "nx:run-commands",
+            "options": {
+              "cwd": "packages/notifications",
+              "command": "NODE_OPTIONS=--max_old_space_size=8192 tsc -b"
+            },
+            "configurations": {},
+            "parallelism": true
+          },
+          "build": {
+            "dependsOn": [
+              "^prepare",
+              "prepare",
+              "^build"
+            ],
+            "options": {
+              "cwd": "packages/notifications",
+              "command": "tsc --build tsconfig.json"
+            },
+            "cache": true,
+            "inputs": [
+              "dependencies",
+              "sourceFiles",
+              "tsConfig"
+            ],
+            "outputs": [
+              "{workspaceRoot}/dist/out-tsc/{projectRoot}",
+              "{projectRoot}/dist",
+              "{projectRoot}/build",
+              "{projectRoot}/.next",
+              "{projectRoot}/types"
+            ],
+            "syncGenerators": [
+              "@nx/js:typescript-sync"
+            ],
+            "metadata": {
+              "technologies": [
+                "typescript"
+              ],
+              "description": "Builds the project with `tsc`.",
+              "help": {
+                "command": "npx tsc --build --help",
+                "example": {
+                  "args": [
+                    "--force"
+                  ]
+                }
+              }
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "build-deps": {
+            "dependsOn": [
+              "^build"
+            ],
+            "configurations": {},
+            "options": {},
+            "parallelism": true,
+            "executor": "nx:noop"
+          },
+          "watch-deps": {
+            "continuous": true,
+            "dependsOn": [
+              "build-deps"
+            ],
+            "executor": "nx:run-commands",
+            "options": {
+              "command": "npx nx watch --projects @universe/notifications --includeDependentProjects -- npx nx build-deps @universe/notifications"
+            },
+            "configurations": {},
+            "parallelism": true
+          },
+          "lint:biome": {
+            "configurations": {},
+            "options": {
+              "cwd": "packages/notifications",
+              "command": "biome check --error-on-warnings ."
+            },
+            "parallelism": true,
+            "dependsOn": [
+              "@uniswap/biome-config:prepare"
+            ],
+            "executor": "nx:run-commands"
+          },
+          "lint:biome:fix": {
+            "configurations": {},
+            "options": {
+              "cwd": "packages/notifications",
+              "command": "biome check . --write"
+            },
+            "parallelism": true,
+            "dependsOn": [
+              "@uniswap/biome-config:prepare"
+            ],
+            "executor": "nx:run-commands"
+          },
+          "lint:eslint": {
+            "configurations": {},
+            "options": {
+              "cwd": "packages/notifications",
+              "command": "eslint . --ext ts,tsx --max-warnings=0"
+            },
+            "parallelism": true,
+            "executor": "nx:run-commands"
+          },
+          "lint:eslint:fix": {
+            "configurations": {},
+            "options": {
+              "cwd": "packages/notifications",
+              "command": "eslint . --ext ts,tsx --fix"
+            },
+            "parallelism": true,
+            "executor": "nx:run-commands"
+          },
+          "lint": {
+            "configurations": {},
+            "options": {},
+            "parallelism": true,
+            "executor": "nx:noop",
+            "dependsOn": [
+              "typecheck",
+              "check:circular",
+              "lint:eslint",
+              "lint:biome"
+            ],
+            "inputs": [
+              "default"
+            ],
+            "cache": true
+          },
+          "lint:fix": {
+            "configurations": {},
+            "options": {},
+            "parallelism": true,
+            "executor": "nx:noop",
+            "dependsOn": [
+              "lint:biome:fix",
+              "lint:eslint:fix"
+            ],
+            "cache": false
+          },
+          "test": {
+            "options": {
+              "cwd": "packages/notifications",
+              "command": "vitest run"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true,
+            "dependsOn": [
+              "^prepare"
+            ],
+            "inputs": [
+              "sourceFiles",
+              "^production",
+              "{projectRoot}/**/*.test.*",
+              "{projectRoot}/**/*.spec.*"
+            ],
+            "cache": true
+          },
+          "test:coverage": {
+            "options": {
+              "cwd": "packages/notifications",
+              "command": "vitest run --coverage"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          }
+        },
+        "name": "@universe/notifications",
+        "includedScripts": [],
+        "tags": [
+          "npm:private"
+        ],
+        "metadata": {
+          "targetGroups": {},
+          "js": {
+            "packageName": "@universe/notifications",
+            "packageMain": "src/index.ts",
+            "isInPackageManagerWorkspaces": true
+          }
+        },
+        "$schema": "../../node_modules/nx/schemas/project-schema.json",
+        "sourceRoot": "packages/notifications/src",
+        "implicitDependencies": []
+      }
+    },
+    "@uniswap/biome-config": {
+      "name": "@uniswap/biome-config",
+      "type": "lib",
+      "data": {
+        "root": "packages/biome-config",
+        "name": "@uniswap/biome-config",
+        "projectType": "library",
+        "tags": [
+          "npm:public",
+          "npm:biome",
+          "npm:config",
+          "npm:linting",
+          "npm:formatting"
+        ],
+        "metadata": {
+          "targetGroups": {
+            "NPM Scripts": [
+              "prepare",
+              "test"
+            ]
+          },
+          "description": "Shared Biome configuration for Uniswap Universe",
+          "js": {
+            "packageName": "@uniswap/biome-config",
+            "packageExports": {
+              ".": "./compiled/base.json"
+            },
+            "isInPackageManagerWorkspaces": true
+          }
+        },
+        "targets": {
+          "prepare": {
+            "executor": "nx:run-script",
+            "options": {
+              "script": "prepare"
+            },
+            "metadata": {
+              "scriptContent": "bun ./scripts/generate.js && biome check --write",
+              "runCommand": "npm run prepare"
+            },
+            "configurations": {},
+            "parallelism": true,
+            "inputs": [
+              "default",
+              "dependencies"
+            ],
+            "cache": true
+          },
+          "test": {
+            "executor": "nx:run-script",
+            "options": {
+              "script": "test"
+            },
+            "metadata": {
+              "scriptContent": "bun test",
+              "runCommand": "npm run test"
+            },
+            "configurations": {},
+            "parallelism": true,
+            "dependsOn": [
+              "^prepare"
+            ],
+            "inputs": [
+              "sourceFiles",
+              "^production",
+              "{projectRoot}/**/*.test.*",
+              "{projectRoot}/**/*.spec.*"
+            ],
+            "cache": true
+          },
+          "nx-release-publish": {
+            "executor": "@nx/js:release-publish",
+            "dependsOn": [
+              "^nx-release-publish"
+            ],
+            "options": {},
+            "configurations": {},
+            "parallelism": true
+          }
+        },
+        "implicitDependencies": []
+      }
+    },
+    "vitest-presets": {
+      "name": "vitest-presets",
+      "type": "lib",
+      "data": {
+        "root": "config/vitest-presets",
+        "projectType": "library",
+        "targets": {
+          "typecheck": {
+            "executor": "nx:run-script",
+            "options": {
+              "script": "typecheck",
+              "cwd": "config/vitest-presets",
+              "command": "NODE_OPTIONS=--max_old_space_size=8192 tsc -b"
+            },
+            "metadata": {
+              "technologies": [
+                "typescript"
+              ],
+              "description": "Runs type-checking for the project.",
+              "help": {
+                "command": "npx tsc --build --help",
+                "example": {
+                  "args": [
+                    "--force"
+                  ]
+                }
+              },
+              "scriptContent": "tsc -b",
+              "runCommand": "npm run typecheck"
+            },
+            "configurations": {},
+            "parallelism": true,
+            "dependsOn": [
+              "prepare",
+              "^typecheck"
+            ],
+            "inputs": [
+              "{projectRoot}/package.json",
+              "{workspaceRoot}/config/tsconfig/app.json",
+              "{workspaceRoot}/tsconfig.base.json",
+              "{projectRoot}/tsconfig.json",
+              "{projectRoot}/src/**/*.ts",
+              "{projectRoot}/src/**/*.tsx",
+              "{projectRoot}/src/**/*.json",
+              {
+                "dependentTasksOutputFiles": "**/*.d.ts"
+              }
+            ],
+            "outputs": [],
+            "cache": true
+          },
+          "build": {
+            "executor": "nx:run-script",
+            "options": {
+              "script": "build"
+            },
+            "metadata": {
+              "technologies": [
+                "typescript"
+              ],
+              "description": "Builds the project with `tsc`.",
+              "help": {
+                "command": "npx tsc --build --help",
+                "example": {
+                  "args": [
+                    "--force"
+                  ]
+                }
+              },
+              "scriptContent": "tsc -b",
+              "runCommand": "npm run build"
+            },
+            "configurations": {},
+            "parallelism": true,
+            "dependsOn": [
+              "^prepare",
+              "prepare",
+              "^build"
+            ],
+            "inputs": [
+              "dependencies",
+              "sourceFiles",
+              "tsConfig"
+            ],
+            "outputs": [
+              "{workspaceRoot}/dist/out-tsc/{projectRoot}",
+              "{projectRoot}/dist",
+              "{projectRoot}/build",
+              "{projectRoot}/.next",
+              "{projectRoot}/types"
+            ],
+            "cache": true
+          },
+          "build-deps": {
+            "dependsOn": [
+              "^build"
+            ],
+            "configurations": {},
+            "options": {},
+            "parallelism": true,
+            "executor": "nx:noop"
+          },
+          "watch-deps": {
+            "continuous": true,
+            "dependsOn": [
+              "build-deps"
+            ],
+            "executor": "nx:run-commands",
+            "options": {
+              "command": "npx nx watch --projects vitest-presets --includeDependentProjects -- npx nx build-deps vitest-presets"
+            },
+            "configurations": {},
+            "parallelism": true
+          },
+          "test": {
+            "executor": "nx:run-script",
+            "options": {
+              "script": "test"
+            },
+            "metadata": {
+              "scriptContent": "vitest run",
+              "runCommand": "npm run test"
+            },
+            "configurations": {},
+            "parallelism": true,
+            "dependsOn": [
+              "^prepare"
+            ],
+            "inputs": [
+              "sourceFiles",
+              "^production",
+              "{projectRoot}/**/*.test.*",
+              "{projectRoot}/**/*.spec.*"
+            ],
+            "cache": true
+          },
+          "test:watch": {
+            "executor": "nx:run-script",
+            "options": {
+              "script": "test:watch"
+            },
+            "metadata": {
+              "scriptContent": "vitest",
+              "runCommand": "npm run test:watch"
+            },
+            "configurations": {},
+            "parallelism": true
+          },
+          "test:coverage": {
+            "executor": "nx:run-script",
+            "options": {
+              "script": "test:coverage"
+            },
+            "metadata": {
+              "scriptContent": "vitest run --coverage",
+              "runCommand": "npm run test:coverage"
+            },
+            "configurations": {},
+            "parallelism": true
+          }
+        },
+        "name": "vitest-presets",
+        "tags": [
+          "npm:private"
+        ],
+        "metadata": {
+          "targetGroups": {
+            "NPM Scripts": [
+              "build",
+              "test",
+              "test:watch",
+              "test:coverage",
+              "typecheck"
+            ]
+          },
+          "js": {
+            "packageName": "vitest-presets",
+            "isInPackageManagerWorkspaces": true
+          }
+        },
+        "implicitDependencies": []
+      }
+    },
+    "api-self-serve": {
+      "name": "api-self-serve",
+      "type": "app",
+      "data": {
+        "root": "apps/api-self-serve",
+        "projectType": "application",
+        "targets": {
+          "typecheck": {
+            "executor": "nx:run-script",
+            "options": {
+              "script": "typecheck",
+              "cwd": "apps/api-self-serve",
+              "command": "NODE_OPTIONS=--max_old_space_size=8192 tsc -b"
+            },
+            "metadata": {
+              "technologies": [
+                "typescript"
+              ],
+              "description": "Runs type-checking for the project.",
+              "help": {
+                "command": "npx tsc --build --help",
+                "example": {
+                  "args": [
+                    "--force"
+                  ]
+                }
+              },
+              "scriptContent": "react-router typegen && tsc",
+              "runCommand": "npm run typecheck"
+            },
+            "configurations": {},
+            "parallelism": true,
+            "dependsOn": [
+              "prepare",
+              "^typecheck"
+            ],
+            "inputs": [
+              "{projectRoot}/package.json",
+              "{workspaceRoot}/config/tsconfig/app.json",
+              "{workspaceRoot}/tsconfig.base.json",
+              "{projectRoot}/tsconfig.json",
+              "{projectRoot}/src/**/*.ts",
+              "{projectRoot}/src/**/*.tsx",
+              "{projectRoot}/src/**/*.json",
+              {
+                "dependentTasksOutputFiles": "**/*.d.ts"
+              }
+            ],
+            "outputs": [],
+            "cache": true
+          },
+          "build": {
+            "executor": "nx:run-script",
+            "options": {
+              "script": "build"
+            },
+            "metadata": {
+              "technologies": [
+                "typescript"
+              ],
+              "description": "Builds the project with `tsc`.",
+              "help": {
+                "command": "npx tsc --build --help",
+                "example": {
+                  "args": [
+                    "--force"
+                  ]
+                }
+              },
+              "scriptContent": "react-router build",
+              "runCommand": "npm run build"
+            },
+            "configurations": {},
+            "parallelism": true,
+            "dependsOn": [
+              "^prepare",
+              "prepare",
+              "^build"
+            ],
+            "inputs": [
+              "dependencies",
+              "sourceFiles",
+              "tsConfig"
+            ],
+            "outputs": [
+              "{workspaceRoot}/dist/out-tsc/{projectRoot}",
+              "{projectRoot}/dist",
+              "{projectRoot}/build",
+              "{projectRoot}/.next",
+              "{projectRoot}/types"
+            ],
+            "cache": true
+          },
+          "build-deps": {
+            "dependsOn": [
+              "^build"
+            ],
+            "configurations": {},
+            "options": {},
+            "parallelism": true,
+            "executor": "nx:noop"
+          },
+          "watch-deps": {
+            "continuous": true,
+            "dependsOn": [
+              "build-deps"
+            ],
+            "executor": "nx:run-commands",
+            "options": {
+              "command": "npx nx watch --projects api-self-serve --includeDependentProjects -- npx nx build-deps api-self-serve"
+            },
+            "configurations": {},
+            "parallelism": true
+          },
+          "dev": {
+            "executor": "nx:run-script",
+            "options": {
+              "script": "dev"
+            },
+            "metadata": {
+              "scriptContent": "react-router dev",
+              "runCommand": "npm run dev"
+            },
+            "configurations": {},
+            "parallelism": true
+          },
+          "start": {
+            "executor": "nx:run-script",
+            "options": {
+              "script": "start"
+            },
+            "metadata": {
+              "scriptContent": "react-router-serve ./build/server/index.js",
+              "runCommand": "npm run start"
+            },
+            "configurations": {},
+            "parallelism": true,
+            "dependsOn": [
+              "^prepare",
+              "prepare"
+            ],
+            "cache": false
+          }
+        },
+        "name": "api-self-serve",
+        "tags": [
+          "npm:private"
+        ],
+        "metadata": {
+          "targetGroups": {
+            "NPM Scripts": [
+              "build",
+              "dev",
+              "start",
+              "typecheck"
+            ]
+          },
+          "js": {
+            "packageName": "api-self-serve",
+            "isInPackageManagerWorkspaces": true
+          }
+        },
+        "implicitDependencies": []
+      }
+    },
+    "jest-presets": {
+      "name": "jest-presets",
+      "type": "app",
+      "data": {
+        "root": "config/jest-presets",
+        "name": "jest-presets",
+        "tags": [
+          "npm:private"
+        ],
+        "metadata": {
+          "targetGroups": {},
+          "js": {
+            "packageName": "jest-presets",
+            "isInPackageManagerWorkspaces": true
+          }
+        },
+        "targets": {},
+        "implicitDependencies": []
+      }
+    },
+    "utilities": {
+      "name": "utilities",
+      "type": "lib",
+      "data": {
+        "root": "packages/utilities",
+        "projectType": "library",
+        "targets": {
+          "typecheck": {
+            "dependsOn": [
+              "prepare",
+              "^typecheck"
+            ],
+            "cache": true,
+            "inputs": [
+              "{projectRoot}/package.json",
+              "{workspaceRoot}/config/tsconfig/app.json",
+              "{workspaceRoot}/tsconfig.base.json",
+              "{projectRoot}/tsconfig.json",
+              "{projectRoot}/src/**/*.ts",
+              "{projectRoot}/src/**/*.tsx",
+              "{projectRoot}/src/**/*.json",
+              {
+                "dependentTasksOutputFiles": "**/*.d.ts"
+              }
+            ],
+            "outputs": [],
+            "syncGenerators": [
+              "@nx/js:typescript-sync"
+            ],
+            "metadata": {
+              "technologies": [
+                "typescript"
+              ],
+              "description": "Runs type-checking for the project.",
+              "help": {
+                "command": "npx tsc --build --help",
+                "example": {
+                  "args": [
+                    "--force"
+                  ]
+                }
+              }
+            },
+            "executor": "nx:run-commands",
+            "options": {
+              "cwd": "packages/utilities",
+              "command": "NODE_OPTIONS=--max_old_space_size=8192 tsc -b"
+            },
+            "configurations": {},
+            "parallelism": true
+          },
+          "build": {
+            "options": {
+              "cwd": "packages/utilities",
+              "command": "tsc -b"
+            },
+            "dependsOn": [
+              "^build",
+              "prepare"
+            ],
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true,
+            "inputs": [
+              "dependencies",
+              "sourceFiles",
+              "tsConfig"
+            ],
+            "outputs": [
+              "{workspaceRoot}/dist/out-tsc/{projectRoot}",
+              "{projectRoot}/dist",
+              "{projectRoot}/build",
+              "{projectRoot}/.next",
+              "{projectRoot}/types"
+            ],
+            "cache": true
+          },
+          "check:deps:usage": {
+            "options": {
+              "cwd": "packages/utilities",
+              "command": "depcheck"
+            },
+            "dependsOn": [
+              "check-promise-version"
+            ],
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true,
+            "cache": true
+          },
+          "check-promise-version": {
+            "options": {
+              "cwd": "packages/utilities",
+              "command": "../../scripts/check-promise-version.sh"
+            },
+            "cache": true,
+            "inputs": [
+              "{workspaceRoot}/scripts/check-promise-version.sh",
+              "dependencies"
+            ],
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "lint:biome": {
+            "configurations": {},
+            "options": {
+              "cwd": "packages/utilities",
+              "command": "biome check --error-on-warnings ."
+            },
+            "parallelism": true,
+            "dependsOn": [
+              "@uniswap/biome-config:prepare"
+            ],
+            "executor": "nx:run-commands"
+          },
+          "lint:biome:fix": {
+            "configurations": {},
+            "options": {
+              "cwd": "packages/utilities",
+              "command": "biome check . --write"
+            },
+            "parallelism": true,
+            "dependsOn": [
+              "@uniswap/biome-config:prepare"
+            ],
+            "executor": "nx:run-commands"
+          },
+          "lint:eslint": {
+            "configurations": {},
+            "options": {
+              "cwd": "packages/utilities",
+              "command": "eslint . --ext ts,tsx --max-warnings=0"
+            },
+            "parallelism": true,
+            "executor": "nx:run-commands"
+          },
+          "lint:eslint:fix": {
+            "configurations": {},
+            "options": {
+              "cwd": "packages/utilities",
+              "command": "eslint . --ext ts,tsx --fix"
+            },
+            "parallelism": true,
+            "executor": "nx:run-commands"
+          },
+          "lint": {
+            "configurations": {},
+            "options": {},
+            "parallelism": true,
+            "executor": "nx:noop",
+            "dependsOn": [
+              "typecheck",
+              "check:circular",
+              "lint:eslint",
+              "lint:biome"
+            ],
+            "inputs": [
+              "default"
+            ],
+            "cache": true
+          },
+          "lint:fix": {
+            "configurations": {},
+            "options": {},
+            "parallelism": true,
+            "executor": "nx:noop",
+            "dependsOn": [
+              "lint:biome:fix",
+              "lint:eslint:fix"
+            ],
+            "cache": false
+          },
+          "test": {
+            "options": {
+              "cwd": "packages/utilities",
+              "command": "vitest run"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true,
+            "dependsOn": [
+              "^prepare"
+            ],
+            "inputs": [
+              "sourceFiles",
+              "^production",
+              "{projectRoot}/**/*.test.*",
+              "{projectRoot}/**/*.spec.*"
+            ],
+            "cache": true
+          }
+        },
+        "name": "utilities",
+        "includedScripts": [],
+        "tags": [
+          "npm:private"
+        ],
+        "metadata": {
+          "targetGroups": {},
+          "js": {
+            "packageName": "utilities",
+            "packageMain": "src/index.ts",
+            "isInPackageManagerWorkspaces": true
+          }
+        },
+        "implicitDependencies": []
+      }
+    },
+    "@universe/sessions": {
+      "name": "@universe/sessions",
+      "type": "lib",
+      "data": {
+        "root": "packages/sessions",
+        "projectType": "library",
+        "targets": {
+          "typecheck": {
+            "dependsOn": [
+              "prepare",
+              "^typecheck"
+            ],
+            "cache": true,
+            "inputs": [
+              "{projectRoot}/package.json",
+              "{workspaceRoot}/config/tsconfig/app.json",
+              "{workspaceRoot}/tsconfig.base.json",
+              "{projectRoot}/tsconfig.json",
+              "{projectRoot}/src/**/*.ts",
+              "{projectRoot}/src/**/*.tsx",
+              "{projectRoot}/src/**/*.json",
+              {
+                "dependentTasksOutputFiles": "**/*.d.ts"
+              }
+            ],
+            "outputs": [],
+            "syncGenerators": [
+              "@nx/js:typescript-sync"
+            ],
+            "metadata": {
+              "technologies": [
+                "typescript"
+              ],
+              "description": "Runs type-checking for the project.",
+              "help": {
+                "command": "npx tsc --build --help",
+                "example": {
+                  "args": [
+                    "--force"
+                  ]
+                }
+              }
+            },
+            "executor": "nx:run-commands",
+            "options": {
+              "cwd": "packages/sessions",
+              "command": "NODE_OPTIONS=--max_old_space_size=8192 tsc -b"
+            },
+            "configurations": {},
+            "parallelism": true
+          },
+          "build": {
+            "dependsOn": [
+              "^prepare",
+              "prepare",
+              "^build"
+            ],
+            "options": {
+              "cwd": "packages/sessions",
+              "command": "tsc --build tsconfig.json"
+            },
+            "cache": true,
+            "inputs": [
+              "dependencies",
+              "sourceFiles",
+              "tsConfig"
+            ],
+            "outputs": [
+              "{workspaceRoot}/dist/out-tsc/{projectRoot}",
+              "{projectRoot}/dist",
+              "{projectRoot}/build",
+              "{projectRoot}/.next",
+              "{projectRoot}/types"
+            ],
+            "syncGenerators": [
+              "@nx/js:typescript-sync"
+            ],
+            "metadata": {
+              "technologies": [
+                "typescript"
+              ],
+              "description": "Builds the project with `tsc`.",
+              "help": {
+                "command": "npx tsc --build --help",
+                "example": {
+                  "args": [
+                    "--force"
+                  ]
+                }
+              }
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "build-deps": {
+            "dependsOn": [
+              "^build"
+            ],
+            "configurations": {},
+            "options": {},
+            "parallelism": true,
+            "executor": "nx:noop"
+          },
+          "watch-deps": {
+            "continuous": true,
+            "dependsOn": [
+              "build-deps"
+            ],
+            "executor": "nx:run-commands",
+            "options": {
+              "command": "npx nx watch --projects @universe/sessions --includeDependentProjects -- npx nx build-deps @universe/sessions"
+            },
+            "configurations": {},
+            "parallelism": true
+          },
+          "lint:biome": {
+            "configurations": {},
+            "options": {
+              "cwd": "packages/sessions",
+              "command": "biome check --error-on-warnings ."
+            },
+            "parallelism": true,
+            "dependsOn": [
+              "@uniswap/biome-config:prepare"
+            ],
+            "executor": "nx:run-commands"
+          },
+          "lint:biome:fix": {
+            "configurations": {},
+            "options": {
+              "cwd": "packages/sessions",
+              "command": "biome check . --write"
+            },
+            "parallelism": true,
+            "dependsOn": [
+              "@uniswap/biome-config:prepare"
+            ],
+            "executor": "nx:run-commands"
+          },
+          "lint:eslint": {
+            "configurations": {},
+            "options": {
+              "cwd": "packages/sessions",
+              "command": "eslint . --ext ts,tsx --max-warnings=0"
+            },
+            "parallelism": true,
+            "executor": "nx:run-commands"
+          },
+          "lint:eslint:fix": {
+            "configurations": {},
+            "options": {
+              "cwd": "packages/sessions",
+              "command": "eslint . --ext ts,tsx --fix"
+            },
+            "parallelism": true,
+            "executor": "nx:run-commands"
+          },
+          "lint": {
+            "configurations": {},
+            "options": {},
+            "parallelism": true,
+            "executor": "nx:noop",
+            "dependsOn": [
+              "typecheck",
+              "check:circular",
+              "lint:eslint",
+              "lint:biome"
+            ],
+            "inputs": [
+              "default"
+            ],
+            "cache": true
+          },
+          "lint:fix": {
+            "configurations": {},
+            "options": {},
+            "parallelism": true,
+            "executor": "nx:noop",
+            "dependsOn": [
+              "lint:biome:fix",
+              "lint:eslint:fix"
+            ],
+            "cache": false
+          },
+          "test": {
+            "options": {
+              "cwd": "packages/sessions",
+              "command": "vitest run"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true,
+            "dependsOn": [
+              "^prepare"
+            ],
+            "inputs": [
+              "sourceFiles",
+              "^production",
+              "{projectRoot}/**/*.test.*",
+              "{projectRoot}/**/*.spec.*"
+            ],
+            "cache": true
+          },
+          "test:coverage": {
+            "options": {
+              "cwd": "packages/sessions",
+              "command": "vitest run --coverage"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          }
+        },
+        "name": "@universe/sessions",
+        "includedScripts": [],
+        "tags": [
+          "npm:private"
+        ],
+        "metadata": {
+          "targetGroups": {},
+          "js": {
+            "packageName": "@universe/sessions",
+            "packageMain": "src/index.ts",
+            "isInPackageManagerWorkspaces": true
+          }
+        },
+        "$schema": "../../node_modules/nx/schemas/project-schema.json",
+        "sourceRoot": "packages/sessions/src",
+        "implicitDependencies": []
+      }
+    },
+    "@universe/uniswap-nx": {
+      "name": "@universe/uniswap-nx",
+      "type": "lib",
+      "data": {
+        "root": "tools/uniswap-nx",
+        "projectType": "library",
+        "targets": {
+          "typecheck": {
+            "dependsOn": [
+              "prepare",
+              "^typecheck"
+            ],
+            "options": {
+              "cwd": "tools/uniswap-nx",
+              "command": "NODE_OPTIONS=--max_old_space_size=8192 tsc -b"
+            },
+            "cache": true,
+            "inputs": [
+              "{projectRoot}/package.json",
+              "{workspaceRoot}/config/tsconfig/app.json",
+              "{workspaceRoot}/tsconfig.base.json",
+              "{projectRoot}/tsconfig.json",
+              "{projectRoot}/src/**/*.ts",
+              "{projectRoot}/src/**/*.tsx",
+              "{projectRoot}/src/**/*.json",
+              {
+                "dependentTasksOutputFiles": "**/*.d.ts"
+              }
+            ],
+            "outputs": [],
+            "syncGenerators": [
+              "@nx/js:typescript-sync"
+            ],
+            "metadata": {
+              "technologies": [
+                "typescript"
+              ],
+              "description": "Runs type-checking for the project.",
+              "help": {
+                "command": "npx tsc --build --help",
+                "example": {
+                  "args": [
+                    "--force"
+                  ]
+                }
+              }
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "build": {
+            "dependsOn": [
+              "^prepare",
+              "prepare",
+              "^build"
+            ],
+            "options": {
+              "cwd": "tools/uniswap-nx",
+              "command": "tsc --build tsconfig.json"
+            },
+            "cache": true,
+            "inputs": [
+              "dependencies",
+              "sourceFiles",
+              "tsConfig"
+            ],
+            "outputs": [
+              "{workspaceRoot}/dist/out-tsc/{projectRoot}",
+              "{projectRoot}/dist",
+              "{projectRoot}/build",
+              "{projectRoot}/.next",
+              "{projectRoot}/types"
+            ],
+            "syncGenerators": [
+              "@nx/js:typescript-sync"
+            ],
+            "metadata": {
+              "technologies": [
+                "typescript"
+              ],
+              "description": "Builds the project with `tsc`.",
+              "help": {
+                "command": "npx tsc --build --help",
+                "example": {
+                  "args": [
+                    "--force"
+                  ]
+                }
+              }
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "lint:biome": {
+            "configurations": {},
+            "options": {
+              "cwd": "tools/uniswap-nx",
+              "command": "biome check --error-on-warnings ."
+            },
+            "parallelism": true,
+            "dependsOn": [
+              "@uniswap/biome-config:prepare"
+            ],
+            "executor": "nx:run-commands"
+          },
+          "lint:biome:fix": {
+            "configurations": {},
+            "options": {
+              "cwd": "tools/uniswap-nx",
+              "command": "biome check . --write"
+            },
+            "parallelism": true,
+            "dependsOn": [
+              "@uniswap/biome-config:prepare"
+            ],
+            "executor": "nx:run-commands"
+          },
+          "lint": {
+            "configurations": {},
+            "options": {},
+            "parallelism": true,
+            "executor": "nx:noop",
+            "dependsOn": [
+              "typecheck",
+              "check:circular",
+              "lint:eslint",
+              "lint:biome"
+            ],
+            "inputs": [
+              "default"
+            ],
+            "cache": true
+          },
+          "lint:fix": {
+            "configurations": {},
+            "options": {},
+            "parallelism": true,
+            "executor": "nx:noop",
+            "dependsOn": [
+              "lint:biome:fix",
+              "lint:eslint:fix"
+            ],
+            "cache": false
+          }
+        },
+        "name": "@universe/uniswap-nx",
+        "tags": [
+          "npm:private"
+        ],
+        "metadata": {
+          "targetGroups": {},
+          "js": {
+            "packageName": "@universe/uniswap-nx",
+            "packageExports": {
+              "./package.json": "./package.json",
+              ".": {
+                "types": "./dist/index.d.ts",
+                "import": "./dist/index.js",
+                "default": "./dist/index.js"
+              }
+            },
+            "packageMain": "./dist/index.js",
+            "isInPackageManagerWorkspaces": true
+          }
+        },
+        "implicitDependencies": []
+      }
+    },
+    "uniswap": {
+      "name": "uniswap",
+      "type": "lib",
+      "data": {
+        "root": "packages/uniswap",
+        "projectType": "library",
+        "targets": {
+          "typecheck": {
+            "dependsOn": [
+              "prepare",
+              "^typecheck",
+              "contracts"
+            ],
+            "cache": true,
+            "inputs": [
+              "{projectRoot}/package.json",
+              "{workspaceRoot}/config/tsconfig/app.json",
+              "{workspaceRoot}/tsconfig.base.json",
+              "{projectRoot}/tsconfig.json",
+              "{projectRoot}/src/**/*.ts",
+              "{projectRoot}/src/**/*.tsx",
+              "{projectRoot}/src/**/*.json",
+              {
+                "dependentTasksOutputFiles": "**/*.d.ts"
+              }
+            ],
+            "outputs": [],
+            "syncGenerators": [
+              "@nx/js:typescript-sync"
+            ],
+            "metadata": {
+              "technologies": [
+                "typescript"
+              ],
+              "description": "Runs type-checking for the project.",
+              "help": {
+                "command": "npx tsc --build --help",
+                "example": {
+                  "args": [
+                    "--force"
+                  ]
+                }
+              }
+            },
+            "executor": "nx:run-commands",
+            "options": {
+              "cwd": "packages/uniswap",
+              "command": "NODE_OPTIONS=--max_old_space_size=8192 tsc -b"
+            },
+            "configurations": {},
+            "parallelism": true
+          },
+          "build": {
+            "options": {
+              "cwd": "packages/uniswap",
+              "command": "tsc -b"
+            },
+            "dependsOn": [
+              "prepare",
+              "^build",
+              "contracts",
+              "graphql:generate"
+            ],
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true,
+            "inputs": [
+              "dependencies",
+              "sourceFiles",
+              "tsConfig"
+            ],
+            "outputs": [
+              "{workspaceRoot}/dist/out-tsc/{projectRoot}",
+              "{projectRoot}/dist",
+              "{projectRoot}/build",
+              "{projectRoot}/.next",
+              "{projectRoot}/types"
+            ],
+            "cache": true
+          },
+          "prepare": {
+            "options": {
+              "cwd": "packages/uniswap",
+              "command": "bun contracts"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true,
+            "inputs": [
+              "default",
+              "dependencies"
+            ],
+            "cache": true
+          },
+          "contracts:compile:abi": {
+            "options": {
+              "cwd": "packages/uniswap",
+              "command": "typechain --target ethers-v5 --out-dir src/abis/types \"./src/abis/**/*.json\""
+            },
+            "cache": true,
+            "inputs": [
+              "default",
+              "!{projectRoot}/src/abis/types/**",
+              "!{projectRoot}/src/data/graphql/**"
+            ],
+            "outputs": [
+              "{projectRoot}/src/abis/types/*.ts",
+              "{projectRoot}/src/abis/types/factories"
+            ],
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "contracts:compile:v3": {
+            "options": {
+              "cwd": "packages/uniswap",
+              "command": "typechain --target ethers-v5 --out-dir src/abis/types/v3 \"../../node_modules/@uniswap/**/artifacts/contracts/**/*[!dbg].json\""
+            },
+            "cache": true,
+            "inputs": [
+              "default",
+              "!{projectRoot}/src/abis/types/**",
+              "!{projectRoot}/src/data/graphql/**"
+            ],
+            "outputs": [
+              "{projectRoot}/src/abis/types/v3/**",
+              "{workspaceRoot}/node_modules/@uniswap/**/artifacts/contracts/**/*[!dbg].json"
+            ],
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "contracts": {
+            "options": {
+              "cwd": "packages/uniswap",
+              "command": "echo \"Compiling contracts...\""
+            },
+            "cache": true,
+            "dependsOn": [
+              "contracts:compile:abi",
+              "contracts:compile:v3"
+            ],
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "check:deps:usage": {
+            "options": {
+              "cwd": "packages/uniswap",
+              "command": "depcheck"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true,
+            "cache": true
+          },
+          "lint:biome": {
+            "configurations": {},
+            "options": {
+              "cwd": "packages/uniswap",
+              "command": "biome check --error-on-warnings ."
+            },
+            "parallelism": true,
+            "dependsOn": [
+              "@uniswap/biome-config:prepare"
+            ],
+            "executor": "nx:run-commands"
+          },
+          "lint:biome:fix": {
+            "configurations": {},
+            "options": {
+              "cwd": "packages/uniswap",
+              "command": "biome check . --write"
+            },
+            "parallelism": true,
+            "dependsOn": [
+              "@uniswap/biome-config:prepare"
+            ],
+            "executor": "nx:run-commands"
+          },
+          "lint:eslint": {
+            "configurations": {},
+            "options": {
+              "cwd": "packages/uniswap",
+              "command": "eslint . --ext ts,tsx --max-warnings=0"
+            },
+            "parallelism": true,
+            "executor": "nx:run-commands"
+          },
+          "lint:eslint:fix": {
+            "configurations": {},
+            "options": {
+              "cwd": "packages/uniswap",
+              "command": "eslint . --ext ts,tsx --fix"
+            },
+            "parallelism": true,
+            "executor": "nx:run-commands"
+          },
+          "lint": {
+            "configurations": {},
+            "options": {},
+            "parallelism": true,
+            "executor": "nx:noop",
+            "dependsOn": [
+              "typecheck",
+              "check:circular",
+              "lint:eslint",
+              "lint:biome"
+            ],
+            "inputs": [
+              "default"
+            ],
+            "cache": true
+          },
+          "lint:fix": {
+            "configurations": {},
+            "options": {},
+            "parallelism": true,
+            "executor": "nx:noop",
+            "dependsOn": [
+              "lint:biome:fix",
+              "lint:eslint:fix"
+            ],
+            "cache": false
+          },
+          "test": {
+            "options": {
+              "cwd": "packages/uniswap",
+              "command": "jest --passWithNoTests"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true,
+            "dependsOn": [
+              "^prepare"
+            ],
+            "inputs": [
+              "sourceFiles",
+              "^production",
+              "{projectRoot}/**/*.test.*",
+              "{projectRoot}/**/*.spec.*"
+            ],
+            "cache": true
+          },
+          "snapshots": {
+            "options": {
+              "cwd": "packages/uniswap",
+              "command": "jest -u"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true,
+            "dependsOn": [
+              "prepare",
+              "typecheck",
+              "lint"
+            ],
+            "cache": true
+          }
+        },
+        "name": "uniswap",
+        "includedScripts": [],
+        "tags": [
+          "npm:private"
+        ],
+        "metadata": {
+          "targetGroups": {},
+          "js": {
+            "packageName": "uniswap",
+            "packageMain": "src/index.ts",
+            "isInPackageManagerWorkspaces": true
+          }
+        },
+        "implicitDependencies": []
+      }
+    },
+    "@universe/config": {
+      "name": "@universe/config",
+      "type": "lib",
+      "data": {
+        "root": "packages/config",
+        "projectType": "library",
+        "targets": {
+          "typecheck": {
+            "dependsOn": [
+              "prepare",
+              "^typecheck"
+            ],
+            "cache": true,
+            "inputs": [
+              "{projectRoot}/package.json",
+              "{workspaceRoot}/config/tsconfig/app.json",
+              "{workspaceRoot}/tsconfig.base.json",
+              "{projectRoot}/tsconfig.json",
+              "{projectRoot}/src/**/*.ts",
+              "{projectRoot}/src/**/*.tsx",
+              "{projectRoot}/src/**/*.json",
+              {
+                "dependentTasksOutputFiles": "**/*.d.ts"
+              }
+            ],
+            "outputs": [],
+            "syncGenerators": [
+              "@nx/js:typescript-sync"
+            ],
+            "metadata": {
+              "technologies": [
+                "typescript"
+              ],
+              "description": "Runs type-checking for the project.",
+              "help": {
+                "command": "npx tsc --build --help",
+                "example": {
+                  "args": [
+                    "--force"
+                  ]
+                }
+              }
+            },
+            "executor": "nx:run-commands",
+            "options": {
+              "cwd": "packages/config",
+              "command": "NODE_OPTIONS=--max_old_space_size=8192 tsc -b"
+            },
+            "configurations": {},
+            "parallelism": true
+          },
+          "build": {
+            "dependsOn": [
+              "^prepare",
+              "prepare",
+              "^build"
+            ],
+            "options": {
+              "cwd": "packages/config",
+              "command": "tsc --build tsconfig.json"
+            },
+            "cache": true,
+            "inputs": [
+              "dependencies",
+              "sourceFiles",
+              "tsConfig"
+            ],
+            "outputs": [
+              "{workspaceRoot}/dist/out-tsc/{projectRoot}",
+              "{projectRoot}/dist",
+              "{projectRoot}/build",
+              "{projectRoot}/.next",
+              "{projectRoot}/types"
+            ],
+            "syncGenerators": [
+              "@nx/js:typescript-sync"
+            ],
+            "metadata": {
+              "technologies": [
+                "typescript"
+              ],
+              "description": "Builds the project with `tsc`.",
+              "help": {
+                "command": "npx tsc --build --help",
+                "example": {
+                  "args": [
+                    "--force"
+                  ]
+                }
+              }
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "build-deps": {
+            "dependsOn": [
+              "^build"
+            ],
+            "configurations": {},
+            "options": {},
+            "parallelism": true,
+            "executor": "nx:noop"
+          },
+          "watch-deps": {
+            "continuous": true,
+            "dependsOn": [
+              "build-deps"
+            ],
+            "executor": "nx:run-commands",
+            "options": {
+              "command": "npx nx watch --projects @universe/config --includeDependentProjects -- npx nx build-deps @universe/config"
+            },
+            "configurations": {},
+            "parallelism": true
+          },
+          "lint:biome": {
+            "configurations": {},
+            "options": {
+              "cwd": "packages/config",
+              "command": "biome check --error-on-warnings ."
+            },
+            "parallelism": true,
+            "dependsOn": [
+              "@uniswap/biome-config:prepare"
+            ],
+            "executor": "nx:run-commands"
+          },
+          "lint:biome:fix": {
+            "configurations": {},
+            "options": {
+              "cwd": "packages/config",
+              "command": "biome check . --write"
+            },
+            "parallelism": true,
+            "dependsOn": [
+              "@uniswap/biome-config:prepare"
+            ],
+            "executor": "nx:run-commands"
+          },
+          "lint:eslint": {
+            "configurations": {},
+            "options": {
+              "cwd": "packages/config",
+              "command": "eslint . --ext ts,tsx --max-warnings=0"
+            },
+            "parallelism": true,
+            "executor": "nx:run-commands"
+          },
+          "lint:eslint:fix": {
+            "configurations": {},
+            "options": {
+              "cwd": "packages/config",
+              "command": "eslint . --ext ts,tsx --fix"
+            },
+            "parallelism": true,
+            "executor": "nx:run-commands"
+          },
+          "lint": {
+            "configurations": {},
+            "options": {},
+            "parallelism": true,
+            "executor": "nx:noop",
+            "dependsOn": [
+              "typecheck",
+              "check:circular",
+              "lint:eslint",
+              "lint:biome"
+            ],
+            "inputs": [
+              "default"
+            ],
+            "cache": true
+          },
+          "lint:fix": {
+            "configurations": {},
+            "options": {},
+            "parallelism": true,
+            "executor": "nx:noop",
+            "dependsOn": [
+              "lint:biome:fix",
+              "lint:eslint:fix"
+            ],
+            "cache": false
+          }
+        },
+        "name": "@universe/config",
+        "includedScripts": [],
+        "tags": [
+          "npm:private"
+        ],
+        "metadata": {
+          "targetGroups": {},
+          "js": {
+            "packageName": "@universe/config",
+            "packageMain": "src/index.ts",
+            "isInPackageManagerWorkspaces": true
+          }
+        },
+        "$schema": "../../node_modules/nx/schemas/project-schema.json",
+        "sourceRoot": "packages/config/src",
+        "implicitDependencies": []
+      }
+    },
+    "@universe/gating": {
+      "name": "@universe/gating",
+      "type": "lib",
+      "data": {
+        "root": "packages/gating",
+        "projectType": "library",
+        "targets": {
+          "typecheck": {
+            "dependsOn": [
+              "prepare",
+              "^typecheck"
+            ],
+            "cache": true,
+            "inputs": [
+              "{projectRoot}/package.json",
+              "{workspaceRoot}/config/tsconfig/app.json",
+              "{workspaceRoot}/tsconfig.base.json",
+              "{projectRoot}/tsconfig.json",
+              "{projectRoot}/src/**/*.ts",
+              "{projectRoot}/src/**/*.tsx",
+              "{projectRoot}/src/**/*.json",
+              {
+                "dependentTasksOutputFiles": "**/*.d.ts"
+              }
+            ],
+            "outputs": [],
+            "syncGenerators": [
+              "@nx/js:typescript-sync"
+            ],
+            "metadata": {
+              "technologies": [
+                "typescript"
+              ],
+              "description": "Runs type-checking for the project.",
+              "help": {
+                "command": "npx tsc --build --help",
+                "example": {
+                  "args": [
+                    "--force"
+                  ]
+                }
+              }
+            },
+            "executor": "nx:run-commands",
+            "options": {
+              "cwd": "packages/gating",
+              "command": "NODE_OPTIONS=--max_old_space_size=8192 tsc -b"
+            },
+            "configurations": {},
+            "parallelism": true
+          },
+          "build": {
+            "dependsOn": [
+              "^prepare",
+              "prepare",
+              "^build"
+            ],
+            "options": {
+              "cwd": "packages/gating",
+              "command": "tsc --build tsconfig.json"
+            },
+            "cache": true,
+            "inputs": [
+              "dependencies",
+              "sourceFiles",
+              "tsConfig"
+            ],
+            "outputs": [
+              "{workspaceRoot}/dist/out-tsc/{projectRoot}",
+              "{projectRoot}/dist",
+              "{projectRoot}/build",
+              "{projectRoot}/.next",
+              "{projectRoot}/types"
+            ],
+            "syncGenerators": [
+              "@nx/js:typescript-sync"
+            ],
+            "metadata": {
+              "technologies": [
+                "typescript"
+              ],
+              "description": "Builds the project with `tsc`.",
+              "help": {
+                "command": "npx tsc --build --help",
+                "example": {
+                  "args": [
+                    "--force"
+                  ]
+                }
+              }
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "build-deps": {
+            "dependsOn": [
+              "^build"
+            ],
+            "configurations": {},
+            "options": {},
+            "parallelism": true,
+            "executor": "nx:noop"
+          },
+          "watch-deps": {
+            "continuous": true,
+            "dependsOn": [
+              "build-deps"
+            ],
+            "executor": "nx:run-commands",
+            "options": {
+              "command": "npx nx watch --projects @universe/gating --includeDependentProjects -- npx nx build-deps @universe/gating"
+            },
+            "configurations": {},
+            "parallelism": true
+          },
+          "lint:biome": {
+            "configurations": {},
+            "options": {
+              "cwd": "packages/gating",
+              "command": "biome check --error-on-warnings ."
+            },
+            "parallelism": true,
+            "dependsOn": [
+              "@uniswap/biome-config:prepare"
+            ],
+            "executor": "nx:run-commands"
+          },
+          "lint:biome:fix": {
+            "configurations": {},
+            "options": {
+              "cwd": "packages/gating",
+              "command": "biome check . --write"
+            },
+            "parallelism": true,
+            "dependsOn": [
+              "@uniswap/biome-config:prepare"
+            ],
+            "executor": "nx:run-commands"
+          },
+          "lint:eslint": {
+            "configurations": {},
+            "options": {
+              "cwd": "packages/gating",
+              "command": "eslint . --ext ts,tsx --max-warnings=0"
+            },
+            "parallelism": true,
+            "executor": "nx:run-commands"
+          },
+          "lint:eslint:fix": {
+            "configurations": {},
+            "options": {
+              "cwd": "packages/gating",
+              "command": "eslint . --ext ts,tsx --fix"
+            },
+            "parallelism": true,
+            "executor": "nx:run-commands"
+          },
+          "lint": {
+            "configurations": {},
+            "options": {},
+            "parallelism": true,
+            "executor": "nx:noop",
+            "dependsOn": [
+              "typecheck",
+              "check:circular",
+              "lint:eslint",
+              "lint:biome"
+            ],
+            "inputs": [
+              "default"
+            ],
+            "cache": true
+          },
+          "lint:fix": {
+            "configurations": {},
+            "options": {},
+            "parallelism": true,
+            "executor": "nx:noop",
+            "dependsOn": [
+              "lint:biome:fix",
+              "lint:eslint:fix"
+            ],
+            "cache": false
+          }
+        },
+        "name": "@universe/gating",
+        "includedScripts": [],
+        "tags": [
+          "npm:private"
+        ],
+        "metadata": {
+          "targetGroups": {},
+          "js": {
+            "packageName": "@universe/gating",
+            "packageMain": "src/index.ts",
+            "isInPackageManagerWorkspaces": true
+          }
+        },
+        "$schema": "../../node_modules/nx/schemas/project-schema.json",
+        "sourceRoot": "packages/gating/src",
+        "implicitDependencies": []
+      }
+    },
+    "tsconfig": {
+      "name": "tsconfig",
+      "type": "app",
+      "data": {
+        "root": "config/tsconfig",
+        "name": "tsconfig",
+        "tags": [
+          "npm:private"
+        ],
+        "metadata": {
+          "targetGroups": {},
+          "js": {
+            "packageName": "tsconfig",
+            "isInPackageManagerWorkspaces": true
+          }
+        },
+        "targets": {},
+        "implicitDependencies": []
+      }
+    },
+    "wallet": {
+      "name": "wallet",
+      "type": "lib",
+      "data": {
+        "root": "packages/wallet",
+        "projectType": "library",
+        "targets": {
+          "typecheck": {
+            "dependsOn": [
+              "prepare",
+              "^typecheck"
+            ],
+            "cache": true,
+            "inputs": [
+              "{projectRoot}/package.json",
+              "{workspaceRoot}/config/tsconfig/app.json",
+              "{workspaceRoot}/tsconfig.base.json",
+              "{projectRoot}/tsconfig.json",
+              "{projectRoot}/src/**/*.ts",
+              "{projectRoot}/src/**/*.tsx",
+              "{projectRoot}/src/**/*.json",
+              {
+                "dependentTasksOutputFiles": "**/*.d.ts"
+              }
+            ],
+            "outputs": [],
+            "syncGenerators": [
+              "@nx/js:typescript-sync"
+            ],
+            "metadata": {
+              "technologies": [
+                "typescript"
+              ],
+              "description": "Runs type-checking for the project.",
+              "help": {
+                "command": "npx tsc --build --help",
+                "example": {
+                  "args": [
+                    "--force"
+                  ]
+                }
+              }
+            },
+            "executor": "nx:run-commands",
+            "options": {
+              "cwd": "packages/wallet",
+              "command": "NODE_OPTIONS=--max_old_space_size=8192 tsc -b"
+            },
+            "configurations": {},
+            "parallelism": true
+          },
+          "build": {
+            "dependsOn": [
+              "^prepare",
+              "prepare",
+              "^build"
+            ],
+            "options": {
+              "cwd": "packages/wallet",
+              "command": "tsc --build tsconfig.json"
+            },
+            "cache": true,
+            "inputs": [
+              "dependencies",
+              "sourceFiles",
+              "tsConfig"
+            ],
+            "outputs": [
+              "{workspaceRoot}/dist/out-tsc/{projectRoot}",
+              "{projectRoot}/dist",
+              "{projectRoot}/build",
+              "{projectRoot}/.next",
+              "{projectRoot}/types"
+            ],
+            "syncGenerators": [
+              "@nx/js:typescript-sync"
+            ],
+            "metadata": {
+              "technologies": [
+                "typescript"
+              ],
+              "description": "Builds the project with `tsc`.",
+              "help": {
+                "command": "npx tsc --build --help",
+                "example": {
+                  "args": [
+                    "--force"
+                  ]
+                }
+              }
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "check:deps:usage": {
+            "options": {
+              "cwd": "packages/wallet",
+              "command": "depcheck"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true,
+            "cache": true
+          },
+          "lint:biome": {
+            "configurations": {},
+            "options": {
+              "cwd": "packages/wallet",
+              "command": "biome check --error-on-warnings ."
+            },
+            "parallelism": true,
+            "dependsOn": [
+              "@uniswap/biome-config:prepare"
+            ],
+            "executor": "nx:run-commands"
+          },
+          "lint:biome:fix": {
+            "configurations": {},
+            "options": {
+              "cwd": "packages/wallet",
+              "command": "biome check . --write"
+            },
+            "parallelism": true,
+            "dependsOn": [
+              "@uniswap/biome-config:prepare"
+            ],
+            "executor": "nx:run-commands"
+          },
+          "lint:eslint": {
+            "configurations": {},
+            "options": {
+              "cwd": "packages/wallet",
+              "command": "eslint . --ext ts,tsx --max-warnings=0"
+            },
+            "parallelism": true,
+            "executor": "nx:run-commands"
+          },
+          "lint:eslint:fix": {
+            "configurations": {},
+            "options": {
+              "cwd": "packages/wallet",
+              "command": "eslint . --ext ts,tsx --fix"
+            },
+            "parallelism": true,
+            "executor": "nx:run-commands"
+          },
+          "lint": {
+            "configurations": {},
+            "options": {},
+            "parallelism": true,
+            "executor": "nx:noop",
+            "dependsOn": [
+              "typecheck",
+              "check:circular",
+              "lint:eslint",
+              "lint:biome"
+            ],
+            "inputs": [
+              "default"
+            ],
+            "cache": true
+          },
+          "lint:fix": {
+            "configurations": {},
+            "options": {},
+            "parallelism": true,
+            "executor": "nx:noop",
+            "dependsOn": [
+              "lint:biome:fix",
+              "lint:eslint:fix"
+            ],
+            "cache": false
+          },
+          "test": {
+            "options": {
+              "cwd": "packages/wallet",
+              "command": "jest"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true,
+            "dependsOn": [
+              "^prepare"
+            ],
+            "inputs": [
+              "sourceFiles",
+              "^production",
+              "{projectRoot}/**/*.test.*",
+              "{projectRoot}/**/*.spec.*"
+            ],
+            "cache": true
+          },
+          "snapshots": {
+            "options": {
+              "cwd": "packages/wallet",
+              "command": "jest -u"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true,
+            "dependsOn": [
+              "prepare",
+              "typecheck",
+              "lint"
+            ],
+            "cache": true
+          }
+        },
+        "name": "wallet",
+        "includedScripts": [],
+        "tags": [
+          "npm:private"
+        ],
+        "metadata": {
+          "targetGroups": {},
+          "js": {
+            "packageName": "wallet",
+            "packageMain": "src/index.ts",
+            "isInPackageManagerWorkspaces": true
+          }
+        },
+        "implicitDependencies": []
+      }
+    },
+    "@uniswap/extension": {
+      "name": "@uniswap/extension",
+      "type": "app",
+      "data": {
+        "root": "apps/extension",
+        "projectType": "application",
+        "targets": {
+          "typecheck": {
+            "dependsOn": [
+              "prepare",
+              "^typecheck"
+            ],
+            "cache": true,
+            "inputs": [
+              "{projectRoot}/package.json",
+              "{workspaceRoot}/config/tsconfig/app.json",
+              "{workspaceRoot}/tsconfig.base.json",
+              "{projectRoot}/tsconfig.json",
+              "{projectRoot}/src/**/*.ts",
+              "{projectRoot}/src/**/*.tsx",
+              "{projectRoot}/src/**/*.json",
+              {
+                "dependentTasksOutputFiles": "**/*.d.ts"
+              }
+            ],
+            "outputs": [],
+            "syncGenerators": [
+              "@nx/js:typescript-sync"
+            ],
+            "metadata": {
+              "technologies": [
+                "typescript"
+              ],
+              "description": "Runs type-checking for the project.",
+              "help": {
+                "command": "npx tsc --build --help",
+                "example": {
+                  "args": [
+                    "--force"
+                  ]
+                }
+              }
+            },
+            "executor": "nx:run-commands",
+            "options": {
+              "cwd": "apps/extension",
+              "command": "NODE_OPTIONS=--max_old_space_size=8192 tsc -b"
+            },
+            "configurations": {},
+            "parallelism": true
+          },
+          "build": {
+            "executor": "nx:noop",
+            "dependsOn": [
+              "^build",
+              "prepare"
+            ],
+            "options": {},
+            "configurations": {},
+            "parallelism": true,
+            "inputs": [
+              "dependencies",
+              "sourceFiles",
+              "tsConfig"
+            ],
+            "outputs": [
+              "{workspaceRoot}/dist/out-tsc/{projectRoot}",
+              "{projectRoot}/dist",
+              "{projectRoot}/build",
+              "{projectRoot}/.next",
+              "{projectRoot}/types"
+            ],
+            "cache": true
+          },
+          "build:firefox": {
+            "options": {
+              "cwd": "apps/extension",
+              "command": "wxt build -b firefox"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "build:production": {
+            "options": {
+              "cwd": "apps/extension",
+              "command": "webpack --node-env=production --env BUILD_ENV=prod BUILD_NUM=${BUILD_NUM:-0}"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true,
+            "dependsOn": [
+              "prepare"
+            ],
+            "inputs": [
+              "dependencies",
+              "default"
+            ],
+            "outputs": [
+              "{projectRoot}/build"
+            ],
+            "cache": true
+          },
+          "build:wxt": {
+            "options": {
+              "cwd": "apps/extension",
+              "command": "wxt build"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "check:circular": {
+            "options": {
+              "cwd": "apps/extension",
+              "command": "concurrently \"../../scripts/check-circular-imports.sh ./src/entrypoints/sidepanel/main.tsx 0\" \"../../scripts/check-circular-imports.sh ./src/entrypoints/onboarding/main.tsx 0\" \"../../scripts/check-circular-imports.sh ./src/entrypoints/unitagClaim/main.tsx 0\""
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true,
+            "cache": true
+          },
+          "check:deps:usage": {
+            "options": {
+              "cwd": "apps/extension",
+              "command": "depcheck"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true,
+            "cache": true
+          },
+          "clean": {
+            "options": {
+              "cwd": "apps/extension",
+              "command": "wxt clean"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "dev": {
+            "options": {
+              "cwd": "apps/extension",
+              "command": "wxt"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "dev:firefox": {
+            "options": {
+              "cwd": "apps/extension",
+              "command": "wxt -b firefox"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "env:local:download": {
+            "options": {
+              "cwd": "apps/extension",
+              "command": "bash ../../scripts/downloadEnvLocal.sh m4dhqfltt3dokkqi3hqwigmf2a .env"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "env:local:upload": {
+            "options": {
+              "cwd": "apps/extension",
+              "command": "bash ../../scripts/uploadEnvLocal.sh m4dhqfltt3dokkqi3hqwigmf2a .env"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "lint": {
+            "configurations": {},
+            "options": {},
+            "parallelism": true,
+            "executor": "nx:noop",
+            "dependsOn": [
+              "typecheck",
+              "check:circular",
+              "lint:eslint",
+              "lint:biome"
+            ],
+            "inputs": [
+              "default"
+            ],
+            "cache": true
+          },
+          "lint:fix": {
+            "configurations": {},
+            "options": {},
+            "parallelism": true,
+            "executor": "nx:noop",
+            "dependsOn": [
+              "lint:biome:fix",
+              "lint:eslint:fix"
+            ],
+            "cache": false
+          },
+          "lint:biome": {
+            "configurations": {},
+            "options": {
+              "cwd": "apps/extension",
+              "command": "biome check --error-on-warnings ."
+            },
+            "parallelism": true,
+            "dependsOn": [
+              "@uniswap/biome-config:prepare"
+            ],
+            "executor": "nx:run-commands"
+          },
+          "lint:biome:fix": {
+            "configurations": {},
+            "options": {
+              "cwd": "apps/extension",
+              "command": "biome check . --write"
+            },
+            "parallelism": true,
+            "dependsOn": [
+              "@uniswap/biome-config:prepare"
+            ],
+            "executor": "nx:run-commands"
+          },
+          "lint:eslint": {
+            "options": {
+              "cwd": "apps/extension",
+              "command": "NODE_OPTIONS=--max_old_space_size=8192 eslint . --ext ts,tsx --max-warnings=0"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "lint:eslint:fix": {
+            "options": {
+              "cwd": "apps/extension",
+              "command": "NODE_OPTIONS=--max-old-space-size=8192 eslint . --ext ts,tsx --fix"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "postinstall": {
+            "options": {
+              "cwd": "apps/extension",
+              "command": "wxt prepare"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "prepare": {
+            "options": {
+              "cwd": "apps/extension",
+              "command": "wxt prepare"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true,
+            "inputs": [
+              "default",
+              "dependencies"
+            ],
+            "cache": true
+          },
+          "snapshots": {
+            "options": {
+              "cwd": "apps/extension",
+              "command": "jest -u"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true,
+            "dependsOn": [
+              "prepare",
+              "typecheck",
+              "lint"
+            ],
+            "cache": true
+          },
+          "start": {
+            "options": {
+              "cwd": "apps/extension",
+              "command": "wxt"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true,
+            "dependsOn": [
+              "^prepare",
+              "prepare"
+            ],
+            "cache": false
+          },
+          "start:absolute": {
+            "options": {
+              "cwd": "apps/extension",
+              "command": "bun run start:absolute:mac"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "start:absolute:mac": {
+            "options": {
+              "cwd": "apps/extension",
+              "command": "WXT_ABSOLUTE_OUTDIR=/Users/Shared/stretch wxt"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "start:absolute:windows": {
+            "options": {
+              "cwd": "apps/extension",
+              "command": "WXT_ABSOLUTE_OUTDIR=C:/ProgramData/stretch wxt"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "start:webpack": {
+            "options": {
+              "cwd": "apps/extension",
+              "command": "webpack serve --config webpack.config.js"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "start:webpack:absolute": {
+            "options": {
+              "cwd": "apps/extension",
+              "command": "webpack serve --config webpack.config.js --output-path /Users/Shared/stretch"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "test": {
+            "options": {
+              "cwd": "apps/extension",
+              "command": "jest"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true,
+            "dependsOn": [
+              "^prepare"
+            ],
+            "inputs": [
+              "sourceFiles",
+              "^production",
+              "{projectRoot}/**/*.test.*",
+              "{projectRoot}/**/*.spec.*"
+            ],
+            "cache": true
+          },
+          "zip": {
+            "options": {
+              "cwd": "apps/extension",
+              "command": "wxt zip"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "zip:firefox": {
+            "options": {
+              "cwd": "apps/extension",
+              "command": "wxt zip -b firefox"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "build:e2e": {
+            "options": {
+              "cwd": "apps/extension",
+              "command": "webpack --node-env=production --env BUILD_ENV=dev BUILD_NUM=0"
+            },
+            "inputs": [
+              "dependencies",
+              "sourceFiles",
+              "tsConfig"
+            ],
+            "outputs": [
+              "{projectRoot}/dist",
+              "{projectRoot}/build",
+              "{projectRoot}/.next",
+              "{projectRoot}/types"
+            ],
+            "cache": true,
+            "dependsOn": [
+              "^build",
+              "prepare"
+            ],
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "playwright:test": {
+            "options": {
+              "cwd": "apps/extension",
+              "command": "playwright test --config=e2e/config/playwright.config.ts"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "playwright:test:smoke": {
+            "options": {
+              "cwd": "apps/extension",
+              "command": "playwright test --config=e2e/config/playwright.config.ts e2e/tests/smoke/"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "playwright:ui": {
+            "options": {
+              "cwd": "apps/extension",
+              "command": "playwright test --ui --config=e2e/config/playwright.config.ts"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "e2e": {
+            "dependsOn": [
+              "build:e2e"
+            ],
+            "executor": "nx:run-commands",
+            "options": {
+              "command": "nx playwright:test extension"
+            },
+            "configurations": {},
+            "parallelism": true
+          },
+          "e2e:smoke": {
+            "dependsOn": [
+              "build:e2e"
+            ],
+            "executor": "nx:run-commands",
+            "options": {
+              "command": "nx playwright:test:smoke extension"
+            },
+            "configurations": {},
+            "parallelism": true
+          },
+          "e2e:ui": {
+            "dependsOn": [
+              "build:e2e"
+            ],
+            "executor": "nx:run-commands",
+            "options": {
+              "command": "nx playwright:ui extension"
+            },
+            "configurations": {},
+            "parallelism": true
+          }
+        },
+        "name": "@uniswap/extension",
+        "includedScripts": [],
+        "tags": [
+          "npm:private"
+        ],
+        "metadata": {
+          "targetGroups": {},
+          "js": {
+            "packageName": "@uniswap/extension",
+            "isInPackageManagerWorkspaces": true
+          }
+        },
+        "implicitDependencies": []
+      }
+    },
+    "@universe/api": {
+      "name": "@universe/api",
+      "type": "lib",
+      "data": {
+        "root": "packages/api",
+        "projectType": "library",
+        "targets": {
+          "typecheck": {
+            "dependsOn": [
+              "prepare",
+              "^typecheck"
+            ],
+            "cache": true,
+            "inputs": [
+              "{projectRoot}/package.json",
+              "{workspaceRoot}/config/tsconfig/app.json",
+              "{workspaceRoot}/tsconfig.base.json",
+              "{projectRoot}/tsconfig.json",
+              "{projectRoot}/src/**/*.ts",
+              "{projectRoot}/src/**/*.tsx",
+              "{projectRoot}/src/**/*.json",
+              {
+                "dependentTasksOutputFiles": "**/*.d.ts"
+              }
+            ],
+            "outputs": [],
+            "syncGenerators": [
+              "@nx/js:typescript-sync"
+            ],
+            "metadata": {
+              "technologies": [
+                "typescript"
+              ],
+              "description": "Runs type-checking for the project.",
+              "help": {
+                "command": "npx tsc --build --help",
+                "example": {
+                  "args": [
+                    "--force"
+                  ]
+                }
+              }
+            },
+            "executor": "nx:run-commands",
+            "options": {
+              "cwd": "packages/api",
+              "command": "NODE_OPTIONS=--max_old_space_size=8192 tsc -b"
+            },
+            "configurations": {},
+            "parallelism": true
+          },
+          "build": {
+            "dependsOn": [
+              "^prepare",
+              "prepare",
+              "^build"
+            ],
+            "options": {
+              "cwd": "packages/api",
+              "command": "tsc --build tsconfig.json"
+            },
+            "cache": true,
+            "inputs": [
+              "dependencies",
+              "sourceFiles",
+              "tsConfig"
+            ],
+            "outputs": [
+              "{workspaceRoot}/dist/out-tsc/{projectRoot}",
+              "{projectRoot}/dist",
+              "{projectRoot}/build",
+              "{projectRoot}/.next",
+              "{projectRoot}/types"
+            ],
+            "syncGenerators": [
+              "@nx/js:typescript-sync"
+            ],
+            "metadata": {
+              "technologies": [
+                "typescript"
+              ],
+              "description": "Builds the project with `tsc`.",
+              "help": {
+                "command": "npx tsc --build --help",
+                "example": {
+                  "args": [
+                    "--force"
+                  ]
+                }
+              }
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "build-deps": {
+            "dependsOn": [
+              "^build"
+            ],
+            "configurations": {},
+            "options": {},
+            "parallelism": true,
+            "executor": "nx:noop"
+          },
+          "watch-deps": {
+            "continuous": true,
+            "dependsOn": [
+              "build-deps"
+            ],
+            "executor": "nx:run-commands",
+            "options": {
+              "command": "npx nx watch --projects @universe/api --includeDependentProjects -- npx nx build-deps @universe/api"
+            },
+            "configurations": {},
+            "parallelism": true
+          },
+          "lint:biome": {
+            "configurations": {},
+            "options": {
+              "cwd": "packages/api",
+              "command": "biome check --error-on-warnings ."
+            },
+            "parallelism": true,
+            "dependsOn": [
+              "@uniswap/biome-config:prepare"
+            ],
+            "executor": "nx:run-commands"
+          },
+          "lint:biome:fix": {
+            "configurations": {},
+            "options": {
+              "cwd": "packages/api",
+              "command": "biome check . --write"
+            },
+            "parallelism": true,
+            "dependsOn": [
+              "@uniswap/biome-config:prepare"
+            ],
+            "executor": "nx:run-commands"
+          },
+          "lint:eslint": {
+            "configurations": {},
+            "options": {
+              "cwd": "packages/api",
+              "command": "eslint . --ext ts,tsx --max-warnings=0"
+            },
+            "parallelism": true,
+            "executor": "nx:run-commands"
+          },
+          "lint:eslint:fix": {
+            "configurations": {},
+            "options": {
+              "cwd": "packages/api",
+              "command": "eslint . --ext ts,tsx --fix"
+            },
+            "parallelism": true,
+            "executor": "nx:run-commands"
+          },
+          "lint": {
+            "configurations": {},
+            "options": {},
+            "parallelism": true,
+            "executor": "nx:noop",
+            "dependsOn": [
+              "typecheck",
+              "check:circular",
+              "lint:eslint",
+              "lint:biome"
+            ],
+            "inputs": [
+              "default"
+            ],
+            "cache": true
+          },
+          "lint:fix": {
+            "configurations": {},
+            "options": {},
+            "parallelism": true,
+            "executor": "nx:noop",
+            "dependsOn": [
+              "lint:biome:fix",
+              "lint:eslint:fix"
+            ],
+            "cache": false
+          },
+          "prepare": {
+            "executor": "nx:noop",
+            "dependsOn": [
+              "graphql:generate",
+              "tradingapi:generate"
+            ],
+            "parallel": false,
+            "cache": false,
+            "configurations": {},
+            "options": {},
+            "parallelism": true,
+            "inputs": [
+              "default",
+              "dependencies"
+            ]
+          },
+          "check:deps:usage": {
+            "options": {
+              "cwd": "packages/api",
+              "command": "depcheck"
+            },
+            "inputs": [
+              "{projectRoot}/package.json",
+              "{projectRoot}/.depcheckrc"
+            ],
+            "cache": true,
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "test": {
+            "options": {
+              "cwd": "packages/api",
+              "command": "vitest run"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true,
+            "dependsOn": [
+              "^prepare"
+            ],
+            "inputs": [
+              "sourceFiles",
+              "^production",
+              "{projectRoot}/**/*.test.*",
+              "{projectRoot}/**/*.spec.*"
+            ],
+            "cache": true
+          },
+          "test:coverage": {
+            "options": {
+              "cwd": "packages/api",
+              "command": "vitest run --coverage"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "tradingapi:schema": {
+            "options": {
+              "cwd": "packages/api",
+              "command": "curl https://api.uniswap.org/v2/trade/api.json -o ./src/clients/trading/api.json"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "tradingapi:generate:openapi": {
+            "options": {
+              "cwd": "packages/api",
+              "command": "openapi --input ./src/clients/trading/api.json --output ./src/clients/trading/__generated__ --useOptions --exportServices true --exportModels true"
+            },
+            "cache": true,
+            "inputs": [
+              "{projectRoot}/src/clients/trading/api.json"
+            ],
+            "outputs": [
+              "{projectRoot}/src/clients/trading/__generated__"
+            ],
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "tradingapi:generate": {
+            "options": {
+              "cwd": "packages/api",
+              "command": "node --no-warnings=ExperimentalWarning --loader ts-node/esm ./scripts/modifyTradingApiTypes.mts"
+            },
+            "cache": true,
+            "inputs": [
+              "{projectRoot}/src/clients/trading/__generated__",
+              "{projectRoot}/scripts/modifyTradingApiTypes.mts",
+              "{projectRoot}/src/clients/trading/types.ts",
+              {
+                "runtime": "node -v"
+              }
+            ],
+            "outputs": [
+              "{projectRoot}/src/clients/trading/__generated__/models"
+            ],
+            "dependsOn": [
+              "tradingapi:generate:openapi"
+            ],
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "graphql:schema": {
+            "options": {
+              "cwd": "packages/api",
+              "command": "get-graphql-schema https://api.uniswap.org/v1/graphql -h Origin=https://app.uniswap.org > ./src/clients/graphql/schema.graphql"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true,
+            "inputs": [
+              "{workspaceRoot}/.env.production",
+              "{projectRoot}/graphql.*.ts"
+            ],
+            "outputs": [
+              "{projectRoot}/schema.graphql"
+            ],
+            "cache": true
+          },
+          "graphql:generate": {
+            "options": {
+              "cwd": "packages/api",
+              "command": "graphql-codegen --config ./src/clients/graphql/codegen.config.ts && node --no-warnings=ExperimentalWarning --loader ts-node/esm ./scripts/fixGraphQLApiTypes.mts"
+            },
+            "cache": true,
+            "inputs": [
+              "{projectRoot}/src/clients/graphql/codegen.config.ts",
+              "{projectRoot}/src/**/*.graphql",
+              "{projectRoot}/src/**/*.gql",
+              "{projectRoot}/scripts/fixGraphQLApiTypes.mts"
+            ],
+            "outputs": [
+              "{projectRoot}/src/clients/graphql/__generated__"
+            ],
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          }
+        },
+        "name": "@universe/api",
+        "includedScripts": [],
+        "tags": [
+          "npm:private"
+        ],
+        "metadata": {
+          "targetGroups": {},
+          "js": {
+            "packageName": "@universe/api",
+            "packageMain": "src/index.ts",
+            "isInPackageManagerWorkspaces": true
+          }
+        },
+        "$schema": "../../node_modules/nx/schemas/project-schema.json",
+        "sourceRoot": "packages/api/src",
+        "implicitDependencies": []
+      }
+    },
+    "@uniswap/mobile": {
+      "name": "@uniswap/mobile",
+      "type": "app",
+      "data": {
+        "root": "apps/mobile",
+        "projectType": "application",
+        "targets": {
+          "typecheck": {
+            "dependsOn": [
+              "prepare",
+              "^typecheck"
+            ],
+            "cache": true,
+            "inputs": [
+              "{projectRoot}/package.json",
+              "{workspaceRoot}/config/tsconfig/app.json",
+              "{workspaceRoot}/tsconfig.base.json",
+              "{projectRoot}/tsconfig.json",
+              "{projectRoot}/src/**/*.ts",
+              "{projectRoot}/src/**/*.tsx",
+              "{projectRoot}/src/**/*.json",
+              {
+                "dependentTasksOutputFiles": "**/*.d.ts"
+              }
+            ],
+            "outputs": [],
+            "syncGenerators": [
+              "@nx/js:typescript-sync"
+            ],
+            "metadata": {
+              "technologies": [
+                "typescript"
+              ],
+              "description": "Runs type-checking for the project.",
+              "help": {
+                "command": "npx tsc --build --help",
+                "example": {
+                  "args": [
+                    "--force"
+                  ]
+                }
+              }
+            },
+            "executor": "nx:run-commands",
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "NODE_OPTIONS=--max_old_space_size=8192 tsc -b"
+            },
+            "configurations": {},
+            "parallelism": true
+          },
+          "build": {
+            "executor": "nx:noop",
+            "options": {},
+            "configurations": {},
+            "parallelism": true,
+            "dependsOn": [
+              "^prepare",
+              "prepare",
+              "^build"
+            ],
+            "inputs": [
+              "dependencies",
+              "sourceFiles",
+              "tsConfig"
+            ],
+            "outputs": [
+              "{workspaceRoot}/dist/out-tsc/{projectRoot}",
+              "{projectRoot}/dist",
+              "{projectRoot}/build",
+              "{projectRoot}/.next",
+              "{projectRoot}/types"
+            ],
+            "cache": true
+          },
+          "android": {
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "bunx expo run:android --variant=devDebug --app-id=com.uniswap.mobile.dev"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "android:release": {
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "bunx expo run:android --variant=devRelease --app-id=com.uniswap.mobile.dev"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "android:beta": {
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "bunx expo run:android --variant=betaDebug --app-id=com.uniswap.mobile.beta"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "android:beta:release": {
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "bunx expo run:android --variant=betaRelease --app-id=com.uniswap.mobile.beta"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "android:prod": {
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "bunx expo run:android --variant=prodDebug"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "android:prod:release": {
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "bunx expo run:android --variant=prodRelease"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "check:deps:usage": {
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "./scripts/checkDepsUsage.sh"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true,
+            "cache": true
+          },
+          "check:bundlesize": {
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "./scripts/checkBundleSize.sh"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "clean": {
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "react-native-clean-project"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "debug:reactotron:install": {
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "./scripts/installDebugger.sh"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "deduplicate": {
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "echo 'Bun automatically deduplicates dependencies'"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "depcheck": {
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "depcheck"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "env:android:keystore:download": {
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "bash ./scripts/downloadAndroidKeystore.sh"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "env:fastlane:download": {
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "bash ./scripts/downloadFastlaneEnv.sh"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "env:fastlane:upload": {
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "bash ./scripts/uploadFastlaneEnv.sh"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "env:local:download": {
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "bash ../../scripts/downloadEnvLocal.sh xmznnx7ozuojy5lnohcmt73aee ../../.env.defaults.local && bun run env:local:copy:swift"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "env:local:upload": {
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "bash ../../scripts/uploadEnvLocal.sh xmznnx7ozuojy5lnohcmt73aee ../../.env.defaults.local"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "env:local:copy:swift": {
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "python3 scripts/copy_env_vars_to_swift.py"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "e2e:prepare": {
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "bun run e2e:generate-ids && bun run e2e:build-js"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "e2e:generate-ids": {
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "mkdir -p .maestro/scripts/dist && ts-node .maestro/scripts/tooling/generateTestIds.ts > .maestro/scripts/dist/testIds.js"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "e2e:build-js": {
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "ts-node .maestro/scripts/tooling/buildPerformanceScripts.ts"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "e2e": {
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "bun run e2e:prepare && maestro test .maestro/flows"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "e2e:onboarding": {
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "bun run e2e:prepare && maestro test .maestro/flows/onboarding"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "e2e:swap": {
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "bun run e2e:prepare && maestro test .maestro/flows/swap"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "e2e:clear-logs": {
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "rm -rf $HOME/.maestro/tests"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "e2e:local:submit-metrics": {
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "cd .maestro/scripts/performance && ./submit-local.sh && cd ../../.."
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "e2e:local:extract-metrics": {
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "cd .maestro/scripts/performance && ./extract-metrics.sh && cd ../../.."
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "e2e:local:process-metrics": {
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "bun run e2e:local:extract-metrics && bun run e2e:local:submit-metrics"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "e2e:interactive": {
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "bun run e2e:prepare && ts-node .maestro/scripts/yarn/e2e-interactive.ts"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "firestore:deploy:rules": {
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "firebase deploy --only firestore:rules"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "link:assets": {
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "react-native-asset"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "check:circular": {
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "../../scripts/check-circular-imports.sh ./src/app/App.tsx 0"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true,
+            "cache": true
+          },
+          "ios": {
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "bunx expo run:ios --scheme Uniswap --configuration Debug"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "ios:interactive": {
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "ts-node scripts/ios-build-interactive/main.ts"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "ios:smol": {
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "bunx expo run:ios --device=\"iPhone SE (3rd generation)\""
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "ios:dev:release": {
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "bunx expo run:ios --configuration Dev"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "ios:beta": {
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "bunx expo run:ios --configuration Beta"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "ios:bundle": {
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "bunx react-native bundle --entry-file apps/mobile/index.js --platform ios --dev false --bundle-output ./ios/main.jsbundle --assets-dest ./ios --sourcemap-output ./ios/main.jsbundle.map"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "ios:release": {
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "bunx expo run:ios --configuration Release"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "lint:biome": {
+            "configurations": {},
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "biome check --error-on-warnings ."
+            },
+            "parallelism": true,
+            "dependsOn": [
+              "@uniswap/biome-config:prepare"
+            ],
+            "executor": "nx:run-commands"
+          },
+          "lint:biome:fix": {
+            "configurations": {},
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "biome check . --write"
+            },
+            "parallelism": true,
+            "dependsOn": [
+              "@uniswap/biome-config:prepare"
+            ],
+            "executor": "nx:run-commands"
+          },
+          "lint": {
+            "configurations": {},
+            "options": {},
+            "parallelism": true,
+            "executor": "nx:noop",
+            "dependsOn": [
+              "typecheck",
+              "check:circular",
+              "lint:eslint",
+              "lint:biome"
+            ],
+            "inputs": [
+              "default"
+            ],
+            "cache": true
+          },
+          "lint:fix": {
+            "configurations": {},
+            "options": {},
+            "parallelism": true,
+            "executor": "nx:noop",
+            "dependsOn": [
+              "lint:biome:fix",
+              "lint:eslint:fix"
+            ],
+            "cache": false
+          },
+          "lint:eslint": {
+            "configurations": {},
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "eslint . --ext ts,tsx --max-warnings=0"
+            },
+            "parallelism": true,
+            "executor": "nx:run-commands"
+          },
+          "lint:eslint:fix": {
+            "configurations": {},
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "eslint . --ext ts,tsx --fix"
+            },
+            "parallelism": true,
+            "executor": "nx:run-commands"
+          },
+          "start": {
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "EXPO_BUILD_CONFIGURATION=Debug NODE_ENV=development bunx expo start --scheme uniswap"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true,
+            "dependsOn": [
+              "^prepare",
+              "prepare"
+            ],
+            "cache": false
+          },
+          "start:e2e": {
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "NODE_ENV=development IS_E2E_TEST=true bunx expo start"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "start:production": {
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "NODE_ENV=production bunx expo start --reset-cache"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "test": {
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "node --max-old-space-size=8912 ../../node_modules/.bin/jest"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true,
+            "dependsOn": [
+              "^prepare"
+            ],
+            "inputs": [
+              "sourceFiles",
+              "^production",
+              "{projectRoot}/**/*.test.*",
+              "{projectRoot}/**/*.spec.*"
+            ],
+            "cache": true
+          },
+          "snapshots": {
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "jest -u"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true,
+            "dependsOn": [
+              "prepare",
+              "typecheck",
+              "lint"
+            ],
+            "cache": true
+          },
+          "unicons": {
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "cd scripts && python3 populate_svgs.py && cd .. && bun run lint --fix"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "pod": {
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "./scripts/podinstall.sh"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "pod:update": {
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "./scripts/podinstall.sh -u"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "storybook:generate": {
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "sb-rn-get-stories"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "prestart": {
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "bun run storybook:generate"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "softreset": {
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "bash ./scripts/resetDevEnv.sh"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "hardreset": {
+            "options": {
+              "cwd": "apps/mobile",
+              "command": "bash ./scripts/resetDevEnv.sh --hard"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          }
+        },
+        "name": "@uniswap/mobile",
+        "includedScripts": [],
+        "tags": [
+          "npm:private"
+        ],
+        "metadata": {
+          "targetGroups": {},
+          "js": {
+            "packageName": "@uniswap/mobile",
+            "packageMain": "./index.js",
+            "isInPackageManagerWorkspaces": true
+          }
+        },
+        "implicitDependencies": []
+      }
+    },
+    "ui": {
+      "name": "ui",
+      "type": "lib",
+      "data": {
+        "root": "packages/ui",
+        "projectType": "library",
+        "targets": {
+          "typecheck": {
+            "dependsOn": [
+              "prepare",
+              "^typecheck"
+            ],
+            "cache": true,
+            "inputs": [
+              "{projectRoot}/package.json",
+              "{workspaceRoot}/config/tsconfig/app.json",
+              "{workspaceRoot}/tsconfig.base.json",
+              "{projectRoot}/tsconfig.json",
+              "{projectRoot}/src/**/*.ts",
+              "{projectRoot}/src/**/*.tsx",
+              "{projectRoot}/src/**/*.json",
+              {
+                "dependentTasksOutputFiles": "**/*.d.ts"
+              }
+            ],
+            "outputs": [],
+            "syncGenerators": [
+              "@nx/js:typescript-sync"
+            ],
+            "metadata": {
+              "technologies": [
+                "typescript"
+              ],
+              "description": "Runs type-checking for the project.",
+              "help": {
+                "command": "npx tsc --build --help",
+                "example": {
+                  "args": [
+                    "--force"
+                  ]
+                }
+              }
+            },
+            "executor": "nx:run-commands",
+            "options": {
+              "cwd": "packages/ui",
+              "command": "NODE_OPTIONS=--max_old_space_size=8192 tsc -b"
+            },
+            "configurations": {},
+            "parallelism": true
+          },
+          "build": {
+            "dependsOn": [
+              "^build",
+              "build:icons"
+            ],
+            "cache": true,
+            "inputs": [
+              "dependencies",
+              "sourceFiles",
+              "tsConfig"
+            ],
+            "outputs": [
+              "{workspaceRoot}/dist/out-tsc/{projectRoot}",
+              "{projectRoot}/dist",
+              "{projectRoot}/build",
+              "{projectRoot}/.next",
+              "{projectRoot}/types"
+            ],
+            "syncGenerators": [
+              "@nx/js:typescript-sync"
+            ],
+            "metadata": {
+              "technologies": [
+                "typescript"
+              ],
+              "description": "Builds the project with `tsc`.",
+              "help": {
+                "command": "npx tsc --build --help",
+                "example": {
+                  "args": [
+                    "--force"
+                  ]
+                }
+              }
+            },
+            "executor": "nx:run-commands",
+            "options": {
+              "cwd": "packages/ui",
+              "command": "tsc --build tsconfig.json"
+            },
+            "configurations": {},
+            "parallelism": true
+          },
+          "build:icons": {
+            "options": {
+              "cwd": "packages/ui",
+              "command": "bunx tsx ./src/scripts/componentize-icons.ts && nx lint:biome:fix ui"
+            },
+            "cache": true,
+            "inputs": [
+              "{projectRoot}/src/scripts/componentize-icons.ts",
+              "{projectRoot}/src/assets/icons/**",
+              "{projectRoot}/src/assets/logos/**"
+            ],
+            "outputs": [
+              "{projectRoot}/src/components/icons/**",
+              "{projectRoot}/src/components/logos/**"
+            ],
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "build:icons:missing": {
+            "options": {
+              "cwd": "packages/ui",
+              "command": "bunx tsx ./src/scripts/componentize-icons.ts --skip-existing && nx lint:biome:fix ui"
+            },
+            "cache": true,
+            "inputs": [
+              "{projectRoot}/src/scripts/componentize-icons.ts",
+              "{projectRoot}/src/assets/icons/**",
+              "{projectRoot}/src/assets/logos/**"
+            ],
+            "outputs": [
+              "{projectRoot}/src/components/icons/**",
+              "{projectRoot}/src/components/logos/**"
+            ],
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "check:deps:usage": {
+            "options": {
+              "cwd": "packages/ui",
+              "command": "depcheck"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true,
+            "cache": true
+          },
+          "lint:biome": {
+            "configurations": {},
+            "options": {
+              "cwd": "packages/ui",
+              "command": "biome check --error-on-warnings ."
+            },
+            "parallelism": true,
+            "dependsOn": [
+              "@uniswap/biome-config:prepare"
+            ],
+            "executor": "nx:run-commands"
+          },
+          "lint:biome:fix": {
+            "configurations": {},
+            "options": {
+              "cwd": "packages/ui",
+              "command": "biome check . --write"
+            },
+            "parallelism": true,
+            "dependsOn": [
+              "@uniswap/biome-config:prepare"
+            ],
+            "executor": "nx:run-commands"
+          },
+          "lint:eslint": {
+            "configurations": {},
+            "options": {
+              "cwd": "packages/ui",
+              "command": "eslint . --ext ts,tsx --max-warnings=0"
+            },
+            "parallelism": true,
+            "executor": "nx:run-commands"
+          },
+          "lint:eslint:fix": {
+            "configurations": {},
+            "options": {
+              "cwd": "packages/ui",
+              "command": "eslint . --ext ts,tsx --fix"
+            },
+            "parallelism": true,
+            "executor": "nx:run-commands"
+          },
+          "lint": {
+            "configurations": {},
+            "options": {},
+            "parallelism": true,
+            "executor": "nx:noop",
+            "dependsOn": [
+              "typecheck",
+              "check:circular",
+              "lint:eslint",
+              "lint:biome"
+            ],
+            "inputs": [
+              "default"
+            ],
+            "cache": true
+          },
+          "lint:fix": {
+            "configurations": {},
+            "options": {},
+            "parallelism": true,
+            "executor": "nx:noop",
+            "dependsOn": [
+              "lint:biome:fix",
+              "lint:eslint:fix"
+            ],
+            "cache": false
+          },
+          "test": {
+            "options": {
+              "cwd": "packages/ui",
+              "command": "vitest run"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true,
+            "dependsOn": [
+              "^prepare"
+            ],
+            "inputs": [
+              "sourceFiles",
+              "^production",
+              "{projectRoot}/**/*.test.*",
+              "{projectRoot}/**/*.spec.*"
+            ],
+            "cache": true
+          },
+          "watch": {
+            "options": {
+              "cwd": "packages/ui",
+              "command": "bun run build --watch"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          }
+        },
+        "name": "ui",
+        "includedScripts": [],
+        "tags": [
+          "npm:private"
+        ],
+        "metadata": {
+          "targetGroups": {},
+          "js": {
+            "packageName": "ui",
+            "packageMain": "./src/index.ts",
+            "isInPackageManagerWorkspaces": true
+          }
+        },
+        "implicitDependencies": []
+      }
+    },
+    "@universe/cli": {
+      "name": "@universe/cli",
+      "type": "app",
+      "data": {
+        "root": "apps/cli",
+        "projectType": "application",
+        "targets": {
+          "typecheck": {
+            "dependsOn": [
+              "prepare",
+              "^typecheck"
+            ],
+            "cache": true,
+            "inputs": [
+              "{projectRoot}/package.json",
+              "{workspaceRoot}/config/tsconfig/app.json",
+              "{workspaceRoot}/tsconfig.base.json",
+              "{projectRoot}/tsconfig.json",
+              "{projectRoot}/src/**/*.ts",
+              "{projectRoot}/src/**/*.tsx",
+              "{projectRoot}/src/**/*.json",
+              {
+                "dependentTasksOutputFiles": "**/*.d.ts"
+              }
+            ],
+            "outputs": [],
+            "syncGenerators": [
+              "@nx/js:typescript-sync"
+            ],
+            "metadata": {
+              "technologies": [
+                "typescript"
+              ],
+              "description": "Runs type-checking for the project.",
+              "help": {
+                "command": "npx tsc --build --help",
+                "example": {
+                  "args": [
+                    "--force"
+                  ]
+                }
+              }
+            },
+            "executor": "nx:run-commands",
+            "options": {
+              "cwd": "apps/cli",
+              "command": "NODE_OPTIONS=--max_old_space_size=8192 tsc -b"
+            },
+            "configurations": {},
+            "parallelism": true
+          },
+          "build": {
+            "executor": "nx:noop",
+            "options": {},
+            "configurations": {},
+            "parallelism": true,
+            "dependsOn": [
+              "^prepare",
+              "prepare",
+              "^build"
+            ],
+            "inputs": [
+              "dependencies",
+              "sourceFiles",
+              "tsConfig"
+            ],
+            "outputs": [
+              "{workspaceRoot}/dist/out-tsc/{projectRoot}",
+              "{projectRoot}/dist",
+              "{projectRoot}/build",
+              "{projectRoot}/.next",
+              "{projectRoot}/types"
+            ],
+            "cache": true
+          },
+          "build-deps": {
+            "dependsOn": [
+              "^build"
+            ],
+            "configurations": {},
+            "options": {},
+            "parallelism": true,
+            "executor": "nx:noop"
+          },
+          "watch-deps": {
+            "continuous": true,
+            "dependsOn": [
+              "build-deps"
+            ],
+            "executor": "nx:run-commands",
+            "options": {
+              "command": "npx nx watch --projects @universe/cli --includeDependentProjects -- npx nx build-deps @universe/cli"
+            },
+            "configurations": {},
+            "parallelism": true
+          },
+          "lint:biome": {
+            "configurations": {},
+            "options": {
+              "cwd": "apps/cli",
+              "command": "biome check --error-on-warnings ."
+            },
+            "parallelism": true,
+            "dependsOn": [
+              "@uniswap/biome-config:prepare"
+            ],
+            "executor": "nx:run-commands"
+          },
+          "lint:biome:fix": {
+            "configurations": {},
+            "options": {
+              "cwd": "apps/cli",
+              "command": "biome check . --write"
+            },
+            "parallelism": true,
+            "dependsOn": [
+              "@uniswap/biome-config:prepare"
+            ],
+            "executor": "nx:run-commands"
+          },
+          "lint:eslint": {
+            "configurations": {},
+            "options": {
+              "cwd": "apps/cli",
+              "command": "eslint . --ext ts,tsx --max-warnings=0"
+            },
+            "parallelism": true,
+            "executor": "nx:run-commands"
+          },
+          "lint:eslint:fix": {
+            "configurations": {},
+            "options": {
+              "cwd": "apps/cli",
+              "command": "eslint . --ext ts,tsx --fix"
+            },
+            "parallelism": true,
+            "executor": "nx:run-commands"
+          },
+          "lint": {
+            "configurations": {},
+            "options": {},
+            "parallelism": true,
+            "executor": "nx:noop",
+            "dependsOn": [
+              "typecheck",
+              "check:circular",
+              "lint:eslint",
+              "lint:biome"
+            ],
+            "inputs": [
+              "default"
+            ],
+            "cache": true
+          },
+          "lint:fix": {
+            "configurations": {},
+            "options": {},
+            "parallelism": true,
+            "executor": "nx:noop",
+            "dependsOn": [
+              "lint:biome:fix",
+              "lint:eslint:fix"
+            ],
+            "cache": false
+          }
+        },
+        "name": "@universe/cli",
+        "includedScripts": [],
+        "tags": [
+          "npm:private"
+        ],
+        "metadata": {
+          "targetGroups": {},
+          "js": {
+            "packageName": "@universe/cli",
+            "packageMain": "src/index.ts",
+            "isInPackageManagerWorkspaces": true
+          }
+        },
+        "$schema": "../../node_modules/nx/schemas/project-schema.json",
+        "sourceRoot": "apps/cli/src",
+        "implicitDependencies": []
+      }
+    },
+    "@universe/web": {
+      "name": "@universe/web",
+      "type": "app",
+      "data": {
+        "root": "apps/web",
+        "projectType": "application",
+        "targets": {
+          "typecheck": {
+            "dependsOn": [
+              "^typecheck",
+              "typecheck:cloud"
+            ],
+            "cache": true,
+            "inputs": [
+              "{projectRoot}/package.json",
+              "{workspaceRoot}/config/tsconfig/app.json",
+              "{workspaceRoot}/tsconfig.base.json",
+              "{projectRoot}/tsconfig.json",
+              "{projectRoot}/src/**/*.ts",
+              "{projectRoot}/src/**/*.tsx",
+              "{projectRoot}/src/**/*.json",
+              {
+                "dependentTasksOutputFiles": "**/*.d.ts"
+              }
+            ],
+            "outputs": [],
+            "syncGenerators": [
+              "@nx/js:typescript-sync"
+            ],
+            "metadata": {
+              "technologies": [
+                "typescript"
+              ],
+              "description": "Runs type-checking for the project.",
+              "help": {
+                "command": "npx tsc --build --help",
+                "example": {
+                  "args": [
+                    "--force"
+                  ]
+                }
+              }
+            },
+            "executor": "nx:run-commands",
+            "options": {
+              "cwd": "apps/web",
+              "command": "NODE_OPTIONS=--max_old_space_size=8192 tsc -b"
+            },
+            "configurations": {},
+            "parallelism": true
+          },
+          "build": {
+            "executor": "nx:noop",
+            "dependsOn": [
+              "prepare",
+              "^build",
+              "build:production"
+            ],
+            "options": {},
+            "configurations": {},
+            "parallelism": true,
+            "inputs": [
+              "dependencies",
+              "sourceFiles",
+              "tsConfig"
+            ],
+            "outputs": [
+              "{workspaceRoot}/dist/out-tsc/{projectRoot}",
+              "{projectRoot}/dist",
+              "{projectRoot}/build",
+              "{projectRoot}/.next",
+              "{projectRoot}/types"
+            ],
+            "cache": true
+          },
+          "nx-release-publish": {
+            "executor": "@nx/js:release-publish",
+            "dependsOn": [
+              "^nx-release-publish"
+            ],
+            "options": {},
+            "configurations": {},
+            "parallelism": true
+          },
+          "wait-for-webserver": {
+            "executor": "nx:run-commands",
+            "options": {
+              "command": "wait-on http://localhost:3000 --timeout 60000 --interval 1000 --delay 5000"
+            },
+            "configurations": {},
+            "parallelism": true
+          },
+          "e2e": {
+            "executor": "nx:run-commands",
+            "options": {
+              "command": "nx playwright:test web",
+              "cwd": "apps/web"
+            },
+            "dependsOn": [
+              "preview:e2e",
+              "wait-for-webserver"
+            ],
+            "configurations": {},
+            "parallelism": true
+          },
+          "e2e:anvil": {
+            "executor": "nx:run-commands",
+            "options": {
+              "command": "nx playwright:test:anvil web",
+              "cwd": "apps/web"
+            },
+            "dependsOn": [
+              "preview:e2e",
+              "wait-for-webserver"
+            ],
+            "configurations": {},
+            "parallelism": true
+          },
+          "e2e:no-anvil": {
+            "executor": "nx:run-commands",
+            "options": {
+              "command": "nx playwright:test:no-anvil web",
+              "cwd": "apps/web"
+            },
+            "dependsOn": [
+              "preview:e2e",
+              "wait-for-webserver"
+            ],
+            "configurations": {},
+            "parallelism": true
+          },
+          "prepare": {
+            "options": {
+              "cwd": "apps/web",
+              "command": "bun ajv"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true,
+            "inputs": [
+              "default",
+              "dependencies"
+            ],
+            "cache": true
+          },
+          "ajv": {
+            "options": {
+              "cwd": "apps/web",
+              "command": "bun run scripts/compile-ajv-validators.js"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "graphql:generate": {
+            "options": {
+              "cwd": "apps/web",
+              "command": "echo 'GraphQL generation handled by uniswap package'"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true,
+            "inputs": [
+              "{projectRoot}/codegen.ts",
+              "{projectRoot}/src/**/schema.graphql",
+              "{projectRoot}/src/**/queries.graphql",
+              "{projectRoot}/src/**/fragments.ts",
+              "{projectRoot}/src/**/queries.ts",
+              "{projectRoot}/src/graphql/**",
+              "{projectRoot}/src/data/**/*.graphql"
+            ],
+            "outputs": [
+              "{projectRoot}/src/data/graphql/**/__generated__/**",
+              "{projectRoot}/data/__generated__/**",
+              "{projectRoot}/graphql/__generated__/**"
+            ],
+            "cache": true
+          },
+          "anvil:mainnet": {
+            "options": {
+              "cwd": "apps/web",
+              "command": "dotenv -- bash -c './scripts/start-anvil.sh \"https://${REACT_APP_QUICKNODE_ENDPOINT_NAME}.quiknode.pro/${REACT_APP_QUICKNODE_ENDPOINT_TOKEN}\" 8545'"
+            },
+            "continuous": true,
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "anvil:base": {
+            "options": {
+              "cwd": "apps/web",
+              "command": "dotenv -- bash -c './scripts/start-anvil.sh \"https://${REACT_APP_QUICKNODE_ENDPOINT_NAME}.base-mainnet.quiknode.pro/${REACT_APP_QUICKNODE_ENDPOINT_TOKEN}\" 8546'"
+            },
+            "continuous": true,
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "check:deps:usage": {
+            "options": {
+              "cwd": "apps/web",
+              "command": "depcheck"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true,
+            "cache": true
+          },
+          "check:circular": {
+            "options": {
+              "cwd": "apps/web",
+              "command": "concurrently \"../../scripts/check-circular-imports.sh ./src/pages/App.tsx 2\" \"../../scripts/check-circular-imports.sh ./src/setupTests.ts 0\""
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true,
+            "cache": true
+          },
+          "sitemap:generate": {
+            "options": {
+              "cwd": "apps/web",
+              "command": "bun run scripts/generate-sitemap.js"
+            },
+            "cache": true,
+            "inputs": [
+              "sourceFiles"
+            ],
+            "outputs": [
+              "{projectRoot}/public/sitemap.xml",
+              "{projectRoot}/public/app-sitemap.xml",
+              "{projectRoot}/public/tokens-sitemap.xml",
+              "{projectRoot}/public/pools-sitemap.xml",
+              "{projectRoot}/public/nfts-sitemap.xml"
+            ],
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "start": {
+            "options": {
+              "cwd": "apps/web",
+              "command": "ROLLDOWN_OPTIONS_VALIDATION=loose vite dev"
+            },
+            "continuous": true,
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true,
+            "dependsOn": [
+              "^prepare",
+              "prepare"
+            ],
+            "cache": false
+          },
+          "dev": {
+            "options": {
+              "cwd": "apps/web",
+              "command": "ROLLDOWN_OPTIONS_VALIDATION=loose vite dev"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "build:production": {
+            "options": {
+              "cwd": "apps/web",
+              "command": "CLOUDFLARE_ENV=production ROLLDOWN_OPTIONS_VALIDATION=loose vite build"
+            },
+            "defaultConfiguration": "production",
+            "inputs": [
+              "default",
+              "^production",
+              "!{projectRoot}/build"
+            ],
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true,
+            "dependsOn": [
+              "prepare"
+            ],
+            "outputs": [
+              "{projectRoot}/build"
+            ],
+            "cache": true
+          },
+          "build:staging": {
+            "options": {
+              "cwd": "apps/web",
+              "command": "CLOUDFLARE_ENV=staging ROLLDOWN_OPTIONS_VALIDATION=loose vite build --mode staging"
+            },
+            "defaultConfiguration": "staging",
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "build:staging:preview": {
+            "options": {
+              "cwd": "apps/web",
+              "command": "VITE_DISABLE_SOURCEMAP=true CLOUDFLARE_ENV=staging ROLLDOWN_OPTIONS_VALIDATION=loose vite build --mode staging"
+            },
+            "defaultConfiguration": "staging",
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "build:e2e": {
+            "options": {
+              "cwd": "apps/web",
+              "command": "REACT_APP_SKIP_CSP=1 VITE_DISABLE_SOURCEMAP=true nx run web:build:production"
+            },
+            "defaultConfiguration": "production",
+            "inputs": [
+              "default",
+              "^production",
+              "!{projectRoot}/build"
+            ],
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "preview": {
+            "options": {
+              "cwd": "apps/web",
+              "command": "ROLLDOWN_OPTIONS_VALIDATION=loose vite preview --port 3000"
+            },
+            "continuous": true,
+            "dependsOn": [
+              "build:production"
+            ],
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "preview:staging": {
+            "options": {
+              "cwd": "apps/web",
+              "command": "ROLLDOWN_OPTIONS_VALIDATION=loose vite preview --port 3000"
+            },
+            "continuous": true,
+            "dependsOn": [
+              "build:staging:preview"
+            ],
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "preview:e2e": {
+            "options": {
+              "cwd": "apps/web",
+              "command": "REACT_APP_SKIP_CSP=1 VITE_DISABLE_SOURCEMAP=true ROLLDOWN_OPTIONS_VALIDATION=loose vite preview --port 3000"
+            },
+            "continuous": true,
+            "dependsOn": [
+              "build:e2e"
+            ],
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "analyze": {
+            "options": {
+              "cwd": "apps/web",
+              "command": "source-map-explorer 'build/assets/*.js' --no-border-checks --gzip"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "lint": {
+            "executor": "nx:noop",
+            "dependsOn": [
+              "check:circular",
+              "check:deps:usage",
+              "lint:eslint",
+              "lint:biome",
+              "typecheck",
+              "typecheck:cloud"
+            ],
+            "configurations": {},
+            "options": {},
+            "parallelism": true,
+            "inputs": [
+              "default"
+            ],
+            "cache": true
+          },
+          "lint:fix": {
+            "configurations": {},
+            "options": {},
+            "parallelism": true,
+            "executor": "nx:noop",
+            "dependsOn": [
+              "lint:biome:fix",
+              "lint:eslint:fix"
+            ],
+            "cache": false
+          },
+          "lint:biome": {
+            "configurations": {},
+            "options": {
+              "cwd": "apps/web",
+              "command": "biome check --error-on-warnings ."
+            },
+            "parallelism": true,
+            "dependsOn": [
+              "@uniswap/biome-config:prepare"
+            ],
+            "executor": "nx:run-commands"
+          },
+          "lint:biome:fix": {
+            "configurations": {},
+            "options": {
+              "cwd": "apps/web",
+              "command": "biome check . --write"
+            },
+            "parallelism": true,
+            "dependsOn": [
+              "@uniswap/biome-config:prepare"
+            ],
+            "executor": "nx:run-commands"
+          },
+          "lint:eslint": {
+            "options": {
+              "cwd": "apps/web",
+              "command": "NODE_OPTIONS=--max_old_space_size=8192 eslint --ignore-path .gitignore --cache --cache-location node_modules/.cache/eslint/ --max-warnings=0 ."
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "lint:eslint:fix": {
+            "options": {
+              "cwd": "apps/web",
+              "command": "eslint --ignore-path .gitignore --cache --cache-location node_modules/.cache/eslint/ . --fix"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "playwright:test": {
+            "options": {
+              "cwd": "apps/web",
+              "command": "playwright test"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "playwright:test:anvil": {
+            "options": {
+              "cwd": "apps/web",
+              "command": "playwright test --grep '\\.anvil\\.'"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "playwright:test:no-anvil": {
+            "options": {
+              "cwd": "apps/web",
+              "command": "playwright test --grep-invert '\\.anvil\\.'"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "typecheck:cloud": {
+            "options": {
+              "cwd": "apps/web",
+              "command": "tsc -p functions/tsconfig.json"
+            },
+            "cache": true,
+            "dependsOn": [
+              "^typecheck"
+            ],
+            "inputs": [
+              "{projectRoot}/functions/**/*.ts"
+            ],
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "find:unused": {
+            "options": {
+              "cwd": "apps/web",
+              "command": "bash scripts/delete-unused-assets.sh"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "test": {
+            "options": {
+              "cwd": "apps/web",
+              "command": "NODE_OPTIONS='--no-deprecation' vitest run"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true,
+            "dependsOn": [
+              "^prepare"
+            ],
+            "inputs": [
+              "sourceFiles",
+              "^production",
+              "{projectRoot}/**/*.test.*",
+              "{projectRoot}/**/*.spec.*"
+            ],
+            "cache": true
+          },
+          "test:set1": {
+            "options": {
+              "cwd": "apps/web",
+              "command": "NODE_OPTIONS='--no-deprecation' vitest run src/components"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true,
+            "dependsOn": [
+              "^prepare"
+            ],
+            "inputs": [
+              "sourceFiles",
+              "^production",
+              "{projectRoot}/**/*.test.*",
+              "{projectRoot}/**/*.spec.*"
+            ],
+            "cache": true
+          },
+          "test:set2": {
+            "options": {
+              "cwd": "apps/web",
+              "command": "NODE_OPTIONS='--no-deprecation' vitest run src/pages src/state"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true,
+            "dependsOn": [
+              "^prepare"
+            ],
+            "inputs": [
+              "sourceFiles",
+              "^production",
+              "{projectRoot}/**/*.test.*",
+              "{projectRoot}/**/*.spec.*"
+            ],
+            "cache": true
+          },
+          "test:set3": {
+            "options": {
+              "cwd": "apps/web",
+              "command": "NODE_OPTIONS='--no-deprecation' vitest run src/hooks src/nft src/utils"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true,
+            "dependsOn": [
+              "^prepare"
+            ],
+            "inputs": [
+              "sourceFiles",
+              "^production",
+              "{projectRoot}/**/*.test.*",
+              "{projectRoot}/**/*.spec.*"
+            ],
+            "cache": true
+          },
+          "test:set4": {
+            "options": {
+              "cwd": "apps/web",
+              "command": "NODE_OPTIONS='--no-deprecation' vitest run src --exclude 'src/components/**' --exclude 'src/pages/**' --exclude 'src/state/**' --exclude 'src/hooks/**' --exclude 'src/nft/**' --exclude 'src/utils/**'"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true,
+            "dependsOn": [
+              "^prepare"
+            ],
+            "inputs": [
+              "sourceFiles",
+              "^production",
+              "{projectRoot}/**/*.test.*",
+              "{projectRoot}/**/*.spec.*"
+            ],
+            "cache": true
+          },
+          "test:watch": {
+            "options": {
+              "cwd": "apps/web",
+              "command": "NODE_OPTIONS='--no-deprecation' vitest watch"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "test:bundle": {
+            "options": {
+              "cwd": "apps/web",
+              "command": "bun run -r esbuild-register ./src/test-utils/bundle-size-test.ts"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "snapshots": {
+            "options": {
+              "cwd": "apps/web",
+              "command": "NODE_OPTIONS='--no-deprecation' vitest run -u"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true,
+            "dependsOn": [
+              "prepare",
+              "typecheck",
+              "lint"
+            ],
+            "cache": true
+          },
+          "test:cloud": {
+            "options": {
+              "cwd": "apps/web",
+              "command": "NODE_OPTIONS='--no-deprecation' vitest run functions --config functions/vitest.config.ts"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "deduplicate": {
+            "options": {
+              "cwd": "apps/web",
+              "command": "echo 'Bun automatically deduplicates dependencies'"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "storybook:run": {
+            "options": {
+              "cwd": "apps/web",
+              "command": "storybook dev -p 6006"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "storybook:run:with-tests": {
+            "options": {
+              "cwd": "apps/web",
+              "command": "concurrently -s second -n \"SB RUN,SB TEST WATCH\" -c \"magenta,blue\" \"bun run storybook:run --quiet\" \"wait-on tcp:127.0.0.1:6006 -t 600000 && bun run storybook:test --watch\""
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "storybook:build": {
+            "options": {
+              "cwd": "apps/web",
+              "command": "storybook build"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true,
+            "dependsOn": [
+              "^build"
+            ],
+            "cache": false
+          },
+          "storybook:test": {
+            "options": {
+              "cwd": "apps/web",
+              "command": "test-storybook --excludeTags=\"no-tests\" --testTimeout 60000"
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "storybook:test:standalone": {
+            "options": {
+              "cwd": "apps/web",
+              "command": "concurrently -k -s first -n \"SB BUILD,SB TEST\" -c \"magenta,blue\" \"bun run storybook:build && http-server storybook-static --port 6006 --silent\" \"wait-on --timeout 600000 tcp:127.0.0.1:6006 && bun run storybook:test --maxWorkers=2\""
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true,
+            "dependsOn": [
+              "^build"
+            ],
+            "cache": false
+          }
+        },
+        "name": "@universe/web",
+        "includedScripts": [],
+        "tags": [
+          "npm:public"
+        ],
+        "metadata": {
+          "targetGroups": {},
+          "description": "Uniswap Interface",
+          "js": {
+            "packageName": "@universe/web",
+            "isInPackageManagerWorkspaces": true
+          }
+        },
+        "sourceRoot": "apps/web/src",
+        "implicitDependencies": []
+      }
+    }
+  },
+  "externalNodes": {},
+  "dependencies": {
+    "@universe/<%= name %>": [
+      {
+        "source": "@universe/<%= name %>",
+        "target": "@uniswap/eslint-config",
+        "type": "static"
+      }
+    ],
+    "@uniswap/eslint-config": [],
+    "@universe/notifications": [
+      {
+        "source": "@universe/notifications",
+        "target": "@uniswap/eslint-config",
+        "type": "static"
+      }
+    ],
+    "@uniswap/biome-config": [],
+    "vitest-presets": [],
+    "api-self-serve": [
+      {
+        "source": "api-self-serve",
+        "target": "@uniswap/eslint-config",
+        "type": "static"
+      }
+    ],
+    "jest-presets": [],
+    "utilities": [
+      {
+        "source": "utilities",
+        "target": "@uniswap/eslint-config",
+        "type": "static"
+      },
+      {
+        "source": "utilities",
+        "target": "vitest-presets",
+        "type": "static"
+      }
+    ],
+    "@universe/sessions": [
+      {
+        "source": "@universe/sessions",
+        "target": "@uniswap/eslint-config",
+        "type": "static"
+      },
+      {
+        "source": "@universe/sessions",
+        "target": "utilities",
+        "type": "static"
+      }
+    ],
+    "@universe/uniswap-nx": [],
+    "uniswap": [
+      {
+        "source": "uniswap",
+        "target": "@uniswap/eslint-config",
+        "type": "static"
+      },
+      {
+        "source": "uniswap",
+        "target": "jest-presets",
+        "type": "static"
+      },
+      {
+        "source": "uniswap",
+        "target": "@universe/api",
+        "type": "static"
+      },
+      {
+        "source": "uniswap",
+        "target": "@universe/config",
+        "type": "static"
+      },
+      {
+        "source": "uniswap",
+        "target": "@universe/gating",
+        "type": "static"
+      },
+      {
+        "source": "uniswap",
+        "target": "ui",
+        "type": "static"
+      },
+      {
+        "source": "uniswap",
+        "target": "utilities",
+        "type": "static"
+      }
+    ],
+    "@universe/config": [
+      {
+        "source": "@universe/config",
+        "target": "@uniswap/eslint-config",
+        "type": "static"
+      },
+      {
+        "source": "@universe/config",
+        "target": "utilities",
+        "type": "static"
+      }
+    ],
+    "@universe/gating": [
+      {
+        "source": "@universe/gating",
+        "target": "@uniswap/eslint-config",
+        "type": "static"
+      },
+      {
+        "source": "@universe/gating",
+        "target": "@universe/api",
+        "type": "static"
+      },
+      {
+        "source": "@universe/gating",
+        "target": "utilities",
+        "type": "static"
+      }
+    ],
+    "tsconfig": [],
+    "wallet": [
+      {
+        "source": "wallet",
+        "target": "@uniswap/eslint-config",
+        "type": "static"
+      },
+      {
+        "source": "wallet",
+        "target": "jest-presets",
+        "type": "static"
+      },
+      {
+        "source": "wallet",
+        "target": "@universe/api",
+        "type": "static"
+      },
+      {
+        "source": "wallet",
+        "target": "@universe/gating",
+        "type": "static"
+      },
+      {
+        "source": "wallet",
+        "target": "ui",
+        "type": "static"
+      },
+      {
+        "source": "wallet",
+        "target": "uniswap",
+        "type": "static"
+      },
+      {
+        "source": "wallet",
+        "target": "utilities",
+        "type": "static"
+      }
+    ],
+    "@uniswap/extension": [
+      {
+        "source": "@uniswap/extension",
+        "target": "@uniswap/eslint-config",
+        "type": "static"
+      },
+      {
+        "source": "@uniswap/extension",
+        "target": "@universe/api",
+        "type": "static"
+      },
+      {
+        "source": "@uniswap/extension",
+        "target": "@universe/gating",
+        "type": "static"
+      },
+      {
+        "source": "@uniswap/extension",
+        "target": "@universe/sessions",
+        "type": "static"
+      },
+      {
+        "source": "@uniswap/extension",
+        "target": "ui",
+        "type": "static"
+      },
+      {
+        "source": "@uniswap/extension",
+        "target": "uniswap",
+        "type": "static"
+      },
+      {
+        "source": "@uniswap/extension",
+        "target": "utilities",
+        "type": "static"
+      },
+      {
+        "source": "@uniswap/extension",
+        "target": "wallet",
+        "type": "static"
+      }
+    ],
+    "@universe/api": [
+      {
+        "source": "@universe/api",
+        "target": "@uniswap/eslint-config",
+        "type": "static"
+      },
+      {
+        "source": "@universe/api",
+        "target": "@universe/config",
+        "type": "static"
+      },
+      {
+        "source": "@universe/api",
+        "target": "@universe/sessions",
+        "type": "static"
+      },
+      {
+        "source": "@universe/api",
+        "target": "utilities",
+        "type": "static"
+      }
+    ],
+    "@uniswap/mobile": [
+      {
+        "source": "@uniswap/mobile",
+        "target": "@uniswap/eslint-config",
+        "type": "static"
+      },
+      {
+        "source": "@uniswap/mobile",
+        "target": "@universe/api",
+        "type": "static"
+      },
+      {
+        "source": "@uniswap/mobile",
+        "target": "@universe/gating",
+        "type": "static"
+      },
+      {
+        "source": "@uniswap/mobile",
+        "target": "@universe/sessions",
+        "type": "static"
+      },
+      {
+        "source": "@uniswap/mobile",
+        "target": "uniswap",
+        "type": "static"
+      },
+      {
+        "source": "@uniswap/mobile",
+        "target": "utilities",
+        "type": "static"
+      },
+      {
+        "source": "@uniswap/mobile",
+        "target": "wallet",
+        "type": "static"
+      }
+    ],
+    "ui": [
+      {
+        "source": "ui",
+        "target": "@uniswap/eslint-config",
+        "type": "static"
+      },
+      {
+        "source": "ui",
+        "target": "vitest-presets",
+        "type": "static"
+      },
+      {
+        "source": "ui",
+        "target": "utilities",
+        "type": "static"
+      }
+    ],
+    "@universe/cli": [
+      {
+        "source": "@universe/cli",
+        "target": "@uniswap/eslint-config",
+        "type": "static"
+      }
+    ],
+    "@universe/web": [
+      {
+        "source": "@universe/web",
+        "target": "@uniswap/eslint-config",
+        "type": "static"
+      },
+      {
+        "source": "@universe/web",
+        "target": "@universe/api",
+        "type": "static"
+      },
+      {
+        "source": "@universe/web",
+        "target": "@universe/gating",
+        "type": "static"
+      },
+      {
+        "source": "@universe/web",
+        "target": "@universe/notifications",
+        "type": "static"
+      },
+      {
+        "source": "@universe/web",
+        "target": "@universe/sessions",
+        "type": "static"
+      },
+      {
+        "source": "@universe/web",
+        "target": "ui",
+        "type": "static"
+      },
+      {
+        "source": "@universe/web",
+        "target": "uniswap",
+        "type": "static"
+      },
+      {
+        "source": "@universe/web",
+        "target": "utilities",
+        "type": "static"
+      }
+    ]
+  },
+  "version": "6.0",
+  "errors": [],
+  "computedAt": 1765773266692
+}

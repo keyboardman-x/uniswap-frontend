@@ -1,0 +1,905 @@
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:41.259Z - Started listening on: /private/var/folders/gr/25wbrsqn3_x44ml9c6vlf0p00000gn/T/734e05d9da30fa4535e6/d.sock
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:41.268Z - [WATCHER]: Subscribed to changes within: /Users/wanfeng/元气/0web3/uniswap源码/uniswap-frontend/uniswap-frontend (native)
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:41.281Z - Established a connection. Number of open connections: 1
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:41.282Z - Established a connection. Number of open connections: 2
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:41.284Z - Closed a connection. Number of open connections: 1
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:41.286Z - [REQUEST]: Client Request for Project Graph Received
+Time for 'plugin worker 93079 code loading' 4.158542000000001
+Time for 'plugin worker 93078 code loading' 3.9397090000000006
+Time for 'plugin worker 93081 code loading' 3.2102910000000016
+Time for 'plugin worker 93080 code loading' 4.019416
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:41.459Z - Time taken for 'Load Nx Plugin: /Users/wanfeng/元气/0web3/uniswap源码/uniswap-frontend/uniswap-frontend/node_modules/nx/src/plugins/project-json/build-nodes/project-json' 168.60062499999998ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:41.468Z - Time taken for 'Load Nx Plugin: /Users/wanfeng/元气/0web3/uniswap源码/uniswap-frontend/uniswap-frontend/node_modules/nx/src/plugins/package-json' 178.63858299999998ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:41.480Z - Time taken for 'loadDefaultNxPlugins' 191.17783300000002ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:41.725Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:41.725Z - [REQUEST]: 
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:41.725Z - [REQUEST]: 
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:41.729Z - No files changed, but no in-memory cached project graph found. Recomputing it...
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 0.4447499999999991
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:41.734Z - Time taken for 'loadSpecifiedNxPlugins' 232.80091600000003ms
+Time for 'nx/core/project-json:createNodes' 2.968416999999988
+Time for 'nx/core/package-json:createNodes' 12.349958999999956
+Time for '@nx/js/typescript:createNodes' 200.27608399999997
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:41.988Z - Time taken for 'build-project-configs' 215.246708ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:41.995Z - Time taken for '@nx/js/typescript:createDependencies' 21.547957999999994ms
+Time for 'build typescript dependencies' 105.01845900000001
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.106Z - Wrote project graph cache to /Users/wanfeng/元气/0web3/uniswap源码/uniswap-frontend/uniswap-frontend/.nx/workspace-data/project-graph.json
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.106Z - [SYNC]: collect registered sync generators
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.107Z - [SYNC]: scheduling: ["@nx/js:typescript-sync"]
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.107Z - [REQUEST]: Responding to the client. project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.107Z - Time taken for 'total for creating and serializing project graph' 821.016166ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.108Z - Done responding to the client project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.108Z - Handled REQUEST_PROJECT_GRAPH. Handling time: 821. Response time: 1.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.112Z - [REQUEST]: Responding to the client. handleRunPreTasksExecution
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.112Z - Done responding to the client handleRunPreTasksExecution
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.112Z - Handled PRE_TASKS_EXECUTION. Handling time: 0. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.112Z - Time taken for 'preTasksExecution' 0.2024579999999787ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.150Z - Reusing in-memory cached project graph because no files changed.
+DEBUG nx::native::tasks::task_hasher: plan length: 7
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "7663861978715868291" (".gitignore") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "7663861978715868291" (".gitignore") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "7663861978715868291" (".gitignore") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "2639606488522719073" ("nx.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*,bun.lock,package.json"}: Adding "9884660793125610946" ("bun.lock") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*,bun.lock,package.json"}: Adding "5686378173406479380" ("package.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "2639606488522719073" ("nx.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Hash Value: "14567271544961430786"
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*"}: Adding "9884660793125610946" ("bun.lock") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*"}: Adding "5686378173406479380" ("package.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Hash Value: "14567271544961430786"
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "2639606488522719073" ("nx.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*,bun.lock,package.json"}: Adding "12962989058573683505" ("tsconfig.base.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*,bun.lock,package.json"}: Adding "15807073290729739744" ("tsconfig.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*,bun.lock,package.json"}: Hash Value: "9839167629387945914"
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*"}: Adding "12962989058573683505" ("tsconfig.base.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*"}: Adding "15807073290729739744" ("tsconfig.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*"}: Hash Value: "9839167629387945914"
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Hash Value: "14567271544961430786"
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*,bun.lock,package.json"}: Adding "9884660793125610946" ("bun.lock") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*,bun.lock,package.json"}: Adding "5686378173406479380" ("package.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*,bun.lock,package.json"}: Adding "9884660793125610946" ("bun.lock") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*,bun.lock,package.json"}: Adding "5686378173406479380" ("package.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*,bun.lock,package.json"}: Adding "12962989058573683505" ("tsconfig.base.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*,bun.lock,package.json"}: Adding "15807073290729739744" ("tsconfig.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*,bun.lock,package.json"}: Hash Value: "9839167629387945914"
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*,bun.lock,package.json"}: Adding "12962989058573683505" ("tsconfig.base.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*,bun.lock,package.json"}: Adding "15807073290729739744" ("tsconfig.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*,bun.lock,package.json"}: Hash Value: "9839167629387945914"
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.190Z - [REQUEST]: Responding to the client. handleHashTasks
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.190Z - Done responding to the client handleHashTasks
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.190Z - Handled HASH_TASKS. Handling time: 40. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.209Z - [SYNC]: running scheduled generator @nx/js:typescript-sync
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.371Z - [REQUEST]: Responding to the client. handleGetEstimatedTaskTimings
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.371Z - Done responding to the client handleGetEstimatedTaskTimings
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.371Z - Handled GET_ESTIMATED_TASK_TIMINGS. Handling time: 13. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.371Z - Established a connection. Number of open connections: 2
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.371Z - Established a connection. Number of open connections: 3
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.372Z - Closed a connection. Number of open connections: 2
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.372Z - [REQUEST]: Client Request for Project Graph Received
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.372Z - Reusing in-memory cached project graph because no files changed.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.373Z - [REQUEST]: Responding to the client. project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.373Z - Time taken for 'total for creating and serializing project graph' 0.21141599999987193ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.373Z - Done responding to the client project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.373Z - Handled REQUEST_PROJECT_GRAPH. Handling time: 1. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.636Z - [SYNC]: @nx/js:typescript-sync error: InvalidSymbol in JSON at 8:15
+   6 |     "noEmit": false,
+   7 |     "emitDeclarationOnly": true,
+>  8 |     "types": [<%- types %>],
+     |               ^^^
+   9 |     "paths": {}
+  10 |   },
+  11 |   "references": []
+
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.636Z - Time taken for 'create-project-graph-async' 19.17616699999985ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.896Z - Established a connection. Number of open connections: 3
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.901Z - Established a connection. Number of open connections: 4
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.902Z - Closed a connection. Number of open connections: 3
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.903Z - [REQUEST]: Client Request for Project Graph Received
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.903Z - Reusing in-memory cached project graph because no files changed.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.903Z - [REQUEST]: Responding to the client. project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.904Z - Time taken for 'total for creating and serializing project graph' 0.28729199999997945ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.908Z - Done responding to the client project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.909Z - Handled REQUEST_PROJECT_GRAPH. Handling time: 0. Response time: 6.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.910Z - Established a connection. Number of open connections: 4
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.910Z - Closed a connection. Number of open connections: 3
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.911Z - Established a connection. Number of open connections: 4
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.912Z - [REQUEST]: Client Request for Project Graph Received
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.913Z - Reusing in-memory cached project graph because no files changed.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.913Z - [REQUEST]: Responding to the client. project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.913Z - Time taken for 'total for creating and serializing project graph' 0.32150000000001455ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.913Z - [REQUEST]: Responding to the client. handleRunPreTasksExecution
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.913Z - Done responding to the client handleRunPreTasksExecution
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.913Z - Handled PRE_TASKS_EXECUTION. Handling time: 0. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.913Z - Time taken for 'preTasksExecution' 0.11145800000008421ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.918Z - Done responding to the client project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.918Z - Handled REQUEST_PROJECT_GRAPH. Handling time: 1. Response time: 5.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.922Z - [REQUEST]: Responding to the client. handleRunPreTasksExecution
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.922Z - Done responding to the client handleRunPreTasksExecution
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.922Z - Handled PRE_TASKS_EXECUTION. Handling time: 0. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.923Z - Time taken for 'preTasksExecution' 0.14774999999985994ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.946Z - Reusing in-memory cached project graph because no files changed.
+DEBUG nx::native::tasks::task_hasher: plan length: 1
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.948Z - [REQUEST]: Responding to the client. handleHashTasks
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.948Z - Done responding to the client handleHashTasks
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.948Z - Handled HASH_TASKS. Handling time: 2. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.982Z - Reusing in-memory cached project graph because no files changed.
+DEBUG nx::native::tasks::task_hasher: plan length: 3
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.998Z - [REQUEST]: Responding to the client. handleHashTasks
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.998Z - Done responding to the client handleHashTasks
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.998Z - Handled HASH_TASKS. Handling time: 16. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:42.998Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:43.019Z - [REQUEST]: Responding to the client. handleGetEstimatedTaskTimings
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:43.019Z - Done responding to the client handleGetEstimatedTaskTimings
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:43.019Z - Handled GET_ESTIMATED_TASK_TIMINGS. Handling time: 0. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:43.055Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:43.126Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:43.127Z - [REQUEST]: Responding to the client. handleGetEstimatedTaskTimings
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:43.127Z - Done responding to the client handleGetEstimatedTaskTimings
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:43.127Z - Handled GET_ESTIMATED_TASK_TIMINGS. Handling time: 0. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:43.187Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:43.211Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:43.211Z - Done responding to the client recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:43.211Z - Handled RECORD_OUTPUTS_HASH. Handling time: 7. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:43.242Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:43.290Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:43.378Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:43.701Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:43.702Z - Done responding to the client recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:43.702Z - Handled RECORD_OUTPUTS_HASH. Handling time: 0. Response time: 1.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:43.704Z - [REQUEST]: Responding to the client. handleRecordTaskRuns
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:43.704Z - Done responding to the client handleRecordTaskRuns
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:43.704Z - Handled RECORD_TASK_RUNS. Handling time: 1. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:43.704Z - [REQUEST]: Responding to the client. handleGetFlakyTasks
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:43.706Z - Done responding to the client handleGetFlakyTasks
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:43.706Z - Handled GET_FLAKY_TASKS. Handling time: 0. Response time: 2.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:43.709Z - [REQUEST]: Responding to the client. handleRunPostTasksExecution
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:43.709Z - Done responding to the client handleRunPostTasksExecution
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:43.710Z - Handled POST_TASKS_EXECUTION. Handling time: 0. Response time: 1.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:43.710Z - Time taken for 'postTasksExecution' 0.5328750000003311ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:43.714Z - Closed a connection. Number of open connections: 3
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:43.724Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:43.724Z - Done responding to the client recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:43.724Z - Handled RECORD_OUTPUTS_HASH. Handling time: 5. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:43.763Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:43.977Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:44.105Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:44.183Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:44.246Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:44.417Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:44.481Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:44.528Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:44.568Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:44.568Z - Done responding to the client recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:44.568Z - Handled RECORD_OUTPUTS_HASH. Handling time: 7. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:44.655Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:44.709Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:44.774Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:44.828Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:44.892Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:44.997Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:45.065Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:45.127Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:45.186Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:45.206Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:45.206Z - Done responding to the client recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:45.206Z - Handled RECORD_OUTPUTS_HASH. Handling time: 5. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:45.239Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:45.291Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:45.354Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:45.412Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:45.533Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:45.590Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:45.674Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:45.727Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:45.791Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:45.851Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:45.912Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:45.964Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:46.028Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:46.087Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:46.139Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:46.199Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:46.265Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:46.340Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:46.398Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:46.460Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:46.555Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:46.606Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:46.658Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:46.720Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:46.763Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:46.764Z - Done responding to the client recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:46.764Z - Handled RECORD_OUTPUTS_HASH. Handling time: 18. Response time: 1.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:46.858Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:46.859Z - Done responding to the client recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:46.859Z - Handled RECORD_OUTPUTS_HASH. Handling time: 0. Response time: 1.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:46.860Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:46.861Z - [REQUEST]: Responding to the client. handleRecordTaskRuns
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:46.861Z - Done responding to the client handleRecordTaskRuns
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:46.861Z - Handled RECORD_TASK_RUNS. Handling time: 0. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:46.862Z - [REQUEST]: Responding to the client. handleGetFlakyTasks
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:46.862Z - Done responding to the client handleGetFlakyTasks
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:46.862Z - Handled GET_FLAKY_TASKS. Handling time: 0. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:46.864Z - [REQUEST]: Responding to the client. handleRunPostTasksExecution
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:46.864Z - Done responding to the client handleRunPostTasksExecution
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:46.864Z - Handled POST_TASKS_EXECUTION. Handling time: 0. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:46.865Z - Time taken for 'postTasksExecution' 0.21845800000028248ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:46.868Z - Closed a connection. Number of open connections: 2
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:46.872Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:46.872Z - Done responding to the client recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:46.872Z - Handled RECORD_OUTPUTS_HASH. Handling time: 0. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:46.922Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:47.806Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:48.173Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:48.173Z - Done responding to the client recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:48.173Z - Handled RECORD_OUTPUTS_HASH. Handling time: 3. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:48.176Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:48.176Z - Done responding to the client recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:48.176Z - Handled RECORD_OUTPUTS_HASH. Handling time: 0. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:48.207Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:49.379Z - [REQUEST]: Responding to the client. handleRecordTaskRuns
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:49.379Z - Done responding to the client handleRecordTaskRuns
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:49.379Z - Handled RECORD_TASK_RUNS. Handling time: 0. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:49.380Z - [REQUEST]: Responding to the client. handleGetFlakyTasks
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:49.380Z - Done responding to the client handleGetFlakyTasks
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:49.380Z - Handled GET_FLAKY_TASKS. Handling time: 1. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:49.381Z - [REQUEST]: Responding to the client. handleRunPostTasksExecution
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:49.381Z - Done responding to the client handleRunPostTasksExecution
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:49.381Z - Handled POST_TASKS_EXECUTION. Handling time: 0. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:49.381Z - Time taken for 'postTasksExecution' 0.12387499999931606ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:27:49.384Z - Closed a connection. Number of open connections: 1
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:41.393Z - [WATCHER]: apps/web/vite.config.mts was modified
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:41.395Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:41.513Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:41.514Z - [REQUEST]: apps/web/vite.config.mts
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:41.514Z - [REQUEST]: 
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:41.527Z - Time taken for 'hash changed files from watcher' 17.51174999999057ms
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 3.7982909999991534
+Time for 'nx/core/project-json:createNodes' 6.215791000009631
+Time for 'nx/core/package-json:createNodes' 35.55708400000003
+Time for '@nx/js/typescript:createNodes' 51.33629199999268
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:41.636Z - Time taken for 'build-project-configs' 63.03474999999162ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:41.650Z - Time taken for '@nx/js/typescript:createDependencies' 24.40595800000301ms
+Time for 'build typescript dependencies' 0.2674589999951422
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:41.656Z - Wrote project graph cache to /Users/wanfeng/元气/0web3/uniswap源码/uniswap-frontend/uniswap-frontend/.nx/workspace-data/project-graph.json
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:41.656Z - [SYNC]: collect registered sync generators
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:41.657Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:41.657Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:41.657Z - [SYNC]: scheduling: ["@nx/js:typescript-sync"]
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:41.657Z - Time taken for 'total execution time for createProjectGraph()' 38.739165999999386ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:41.857Z - [SYNC]: running scheduled generator @nx/js:typescript-sync
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:41.861Z - [REQUEST]: Client Request for Project Graph Received
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:41.861Z - Reusing in-memory cached project graph because no files changed.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:41.861Z - [REQUEST]: Responding to the client. project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:41.861Z - Time taken for 'total for creating and serializing project graph' 0.234375ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:41.861Z - Done responding to the client project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:41.862Z - Handled REQUEST_PROJECT_GRAPH. Handling time: 0. Response time: 1.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:42.125Z - [SYNC]: @nx/js:typescript-sync error: InvalidSymbol in JSON at 8:15
+   6 |     "noEmit": false,
+   7 |     "emitDeclarationOnly": true,
+>  8 |     "types": [<%- types %>],
+     |               ^^^
+   9 |     "paths": {}
+  10 |   },
+  11 |   "references": []
+
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:42.125Z - Time taken for 'create-project-graph-async' 2.7231250000040745ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:52.381Z - Established a connection. Number of open connections: 2
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:52.382Z - Established a connection. Number of open connections: 3
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:52.383Z - Closed a connection. Number of open connections: 2
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:52.383Z - Established a connection. Number of open connections: 3
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:52.383Z - Closed a connection. Number of open connections: 2
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:52.385Z - [REQUEST]: Client Request for Project Graph Received
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:52.386Z - Reusing in-memory cached project graph because no files changed.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:52.386Z - [REQUEST]: Responding to the client. project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:52.386Z - Time taken for 'total for creating and serializing project graph' 0.6654580000031274ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:52.387Z - Done responding to the client project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:52.387Z - Handled REQUEST_PROJECT_GRAPH. Handling time: 1. Response time: 1.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:52.404Z - [REQUEST]: Responding to the client. handleContextFileData
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:52.406Z - Done responding to the client handleContextFileData
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:52.406Z - Handled GET_CONTEXT_FILE_DATA. Handling time: 12. Response time: 2.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:52.414Z - Closed a connection. Number of open connections: 1
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:53.439Z - Established a connection. Number of open connections: 2
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:53.440Z - Established a connection. Number of open connections: 3
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:53.440Z - Closed a connection. Number of open connections: 2
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:53.440Z - Established a connection. Number of open connections: 3
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:53.440Z - Closed a connection. Number of open connections: 2
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:53.441Z - [REQUEST]: Client Request for Project Graph Received
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:53.441Z - Reusing in-memory cached project graph because no files changed.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:53.441Z - [REQUEST]: Responding to the client. project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:53.441Z - Time taken for 'total for creating and serializing project graph' 0.3779999999969732ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:53.442Z - Done responding to the client project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:53.442Z - Handled REQUEST_PROJECT_GRAPH. Handling time: 0. Response time: 1.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:53.444Z - [REQUEST]: Client Request for Project Graph Received
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:53.444Z - Reusing in-memory cached project graph because no files changed.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:53.444Z - [REQUEST]: Responding to the client. project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:53.444Z - Time taken for 'total for creating and serializing project graph' 0.2006249999976717ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:53.444Z - Done responding to the client project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:53.444Z - Handled REQUEST_PROJECT_GRAPH. Handling time: 0. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:29:53.446Z - Established a connection. Number of open connections: 3
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:13.642Z - Established a connection. Number of open connections: 4
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:13.643Z - Closed a connection. Number of open connections: 3
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:13.643Z - Established a connection. Number of open connections: 4
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:13.645Z - [REQUEST]: Client Request for Project Graph Received
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:13.646Z - Reusing in-memory cached project graph because no files changed.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:13.646Z - [REQUEST]: Responding to the client. project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:13.646Z - Time taken for 'total for creating and serializing project graph' 0.6067090000142343ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:13.647Z - Done responding to the client project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:13.647Z - Handled REQUEST_PROJECT_GRAPH. Handling time: 1. Response time: 1.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:13.651Z - [REQUEST]: Responding to the client. handleRunPreTasksExecution
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:13.651Z - Done responding to the client handleRunPreTasksExecution
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:13.651Z - Handled PRE_TASKS_EXECUTION. Handling time: 1. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:13.651Z - Time taken for 'preTasksExecution' 0.13329199998406693ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:13.655Z - [SYNC]: get sync generators changes on demand ["@nx/js:typescript-sync"]
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:13.655Z - [SYNC]: @nx/js:typescript-sync not scheduled and has cached result, returning cached result
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:13.655Z - [REQUEST]: Responding to the client. handleGetSyncGeneratorChanges
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:13.655Z - Done responding to the client handleGetSyncGeneratorChanges
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:13.655Z - Handled GET_SYNC_GENERATOR_CHANGES. Handling time: 0. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:44.915Z - [WATCHER]: apps/web/vite.config.mts was modified
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:44.919Z - [REQUEST]: Responding to the client. File watch changed
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:44.919Z - Done responding to the client File watch changed
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:44.919Z - Handled FILE-WATCH-CHANGED. Handling time: 1. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:44.919Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:44.919Z - Time taken for 'changed-projects' 2.4282079999975394ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:45.019Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:45.019Z - [REQUEST]: apps/web/vite.config.mts
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:45.019Z - [REQUEST]: 
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 0.8846670000057202
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:45.026Z - Time taken for 'hash changed files from watcher' 2.807291000004625ms
+Time for 'nx/core/project-json:createNodes' 5.329750000004424
+Time for 'nx/core/package-json:createNodes' 9.756416999996873
+Time for '@nx/js/typescript:createNodes' 19.838959000015166
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:45.079Z - Time taken for 'build-project-configs' 26.624959000007948ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:45.084Z - Time taken for '@nx/js/typescript:createDependencies' 10.696709000010742ms
+Time for 'build typescript dependencies' 0.011459000001195818
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:45.092Z - Wrote project graph cache to /Users/wanfeng/元气/0web3/uniswap源码/uniswap-frontend/uniswap-frontend/.nx/workspace-data/project-graph.json
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:45.092Z - [SYNC]: collect registered sync generators
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:45.092Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:45.092Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:45.092Z - [SYNC]: scheduling: ["@nx/js:typescript-sync"]
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:45.092Z - Time taken for 'total execution time for createProjectGraph()' 20.06050000002142ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:45.192Z - [SYNC]: running scheduled generator @nx/js:typescript-sync
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:45.195Z - [REQUEST]: Client Request for Project Graph Received
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:45.195Z - Reusing in-memory cached project graph because no files changed.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:45.195Z - [REQUEST]: Responding to the client. project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:45.195Z - Time taken for 'total for creating and serializing project graph' 0.1789170000120066ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:45.195Z - Done responding to the client project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:45.195Z - Handled REQUEST_PROJECT_GRAPH. Handling time: 0. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:45.306Z - [SYNC]: @nx/js:typescript-sync error: InvalidSymbol in JSON at 8:15
+   6 |     "noEmit": false,
+   7 |     "emitDeclarationOnly": true,
+>  8 |     "types": [<%- types %>],
+     |               ^^^
+   9 |     "paths": {}
+  10 |   },
+  11 |   "references": []
+
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:45.306Z - Time taken for 'create-project-graph-async' 2.1439580000005662ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:55.925Z - Established a connection. Number of open connections: 5
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:55.927Z - [REQUEST]: Client Request for Project Graph Received
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:55.928Z - Reusing in-memory cached project graph because no files changed.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:55.928Z - [REQUEST]: Responding to the client. project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:55.928Z - Time taken for 'total for creating and serializing project graph' 0.5488750000076834ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:55.928Z - Closed a connection. Number of open connections: 4
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:55.929Z - Done responding to the client project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:55.929Z - Handled REQUEST_PROJECT_GRAPH. Handling time: 1. Response time: 1.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:55.936Z - [REQUEST]: Responding to the client. handleContextFileData
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:55.938Z - Done responding to the client handleContextFileData
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:55.938Z - Handled GET_CONTEXT_FILE_DATA. Handling time: 6. Response time: 2.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:55.943Z - Closed a connection. Number of open connections: 3
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:56.529Z - Closed a connection. Number of open connections: 2
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:56.530Z - Established a connection. Number of open connections: 3
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:56.530Z - Closed a connection. Number of open connections: 2
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:56.530Z - Established a connection. Number of open connections: 3
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:56.530Z - Closed a connection. Number of open connections: 2
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:56.530Z - Established a connection. Number of open connections: 3
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:56.531Z - [REQUEST]: Client Request for Project Graph Received
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:56.531Z - Reusing in-memory cached project graph because no files changed.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:56.531Z - [REQUEST]: Responding to the client. project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:56.531Z - Time taken for 'total for creating and serializing project graph' 0.24549999998998828ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:56.532Z - Done responding to the client project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:56.532Z - Handled REQUEST_PROJECT_GRAPH. Handling time: 0. Response time: 1.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:56.533Z - [REQUEST]: Client Request for Project Graph Received
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:56.533Z - Reusing in-memory cached project graph because no files changed.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:56.533Z - [REQUEST]: Responding to the client. project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:56.533Z - Time taken for 'total for creating and serializing project graph' 0.19187499998952262ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:56.534Z - Done responding to the client project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:56.534Z - Handled REQUEST_PROJECT_GRAPH. Handling time: 0. Response time: 1.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:30:56.534Z - Established a connection. Number of open connections: 4
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:31:17.693Z - Closed a connection. Number of open connections: 3
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:32.621Z - [WATCHER]: nx.json was modified
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:32.638Z - [REQUEST]: Responding to the client. File watch changed
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:32.638Z - Done responding to the client File watch changed
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:32.638Z - Handled FILE-WATCH-CHANGED. Handling time: 2. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:32.638Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:32.640Z - Time taken for 'changed-projects' 5.115374999993946ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:32.737Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:32.738Z - [REQUEST]: nx.json
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:32.738Z - [REQUEST]: 
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:32.757Z - Time taken for 'hash changed files from watcher' 7.175458999990951ms
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 6.778249999973923
+Time for 'nx/core/project-json:createNodes' 7.540333000011742
+Time for 'nx/core/package-json:createNodes' 10.345125000050757
+Time for '@nx/js/typescript:createNodes' 27.585041999991518
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:32.816Z - Time taken for 'build-project-configs' 43.82220799999777ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:32.820Z - Time taken for '@nx/js/typescript:createDependencies' 10.687999999965541ms
+Time for 'build typescript dependencies' 0.012875000014901161
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:32.828Z - Wrote project graph cache to /Users/wanfeng/元气/0web3/uniswap源码/uniswap-frontend/uniswap-frontend/.nx/workspace-data/project-graph.json
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:32.828Z - [SYNC]: collect registered sync generators
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:32.829Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:32.829Z - Time taken for 'total execution time for createProjectGraph()' 18.22591600002488ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:33.642Z - Established a connection. Number of open connections: 4
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:33.642Z - [REQUEST]: Client Request for Project Graph Received
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:33.643Z - Reusing in-memory cached project graph because no files changed.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:33.643Z - [REQUEST]: Responding to the client. project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:33.643Z - Time taken for 'total for creating and serializing project graph' 0.23120799998287112ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:33.643Z - Closed a connection. Number of open connections: 3
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:33.644Z - Done responding to the client project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:33.644Z - Handled REQUEST_PROJECT_GRAPH. Handling time: 1. Response time: 1.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:33.653Z - [REQUEST]: Responding to the client. handleContextFileData
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:33.655Z - Done responding to the client handleContextFileData
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:33.655Z - Handled GET_CONTEXT_FILE_DATA. Handling time: 6. Response time: 2.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:33.673Z - Closed a connection. Number of open connections: 2
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:34.845Z - Closed a connection. Number of open connections: 1
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:34.846Z - Established a connection. Number of open connections: 2
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:34.846Z - Closed a connection. Number of open connections: 1
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:34.846Z - Established a connection. Number of open connections: 2
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:34.846Z - Established a connection. Number of open connections: 3
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:34.846Z - Closed a connection. Number of open connections: 2
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:34.871Z - [REQUEST]: Client Request for Project Graph Received
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:34.871Z - Reusing in-memory cached project graph because no files changed.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:34.871Z - [REQUEST]: Responding to the client. project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:34.871Z - Time taken for 'total for creating and serializing project graph' 0.6007080000126734ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:34.874Z - Done responding to the client project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:34.874Z - Handled REQUEST_PROJECT_GRAPH. Handling time: 0. Response time: 3.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:34.878Z - [REQUEST]: Client Request for Project Graph Received
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:34.879Z - Reusing in-memory cached project graph because no files changed.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:34.879Z - [REQUEST]: Responding to the client. project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:34.879Z - Time taken for 'total for creating and serializing project graph' 0.5976249999948777ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:34.880Z - Done responding to the client project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:34.880Z - Handled REQUEST_PROJECT_GRAPH. Handling time: 1. Response time: 1.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:34.882Z - Established a connection. Number of open connections: 3
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:49.952Z - Established a connection. Number of open connections: 4
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:49.953Z - Established a connection. Number of open connections: 5
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:49.954Z - Closed a connection. Number of open connections: 4
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:49.956Z - [REQUEST]: Client Request for Project Graph Received
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:49.957Z - Reusing in-memory cached project graph because no files changed.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:49.957Z - [REQUEST]: Responding to the client. project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:49.957Z - Time taken for 'total for creating and serializing project graph' 0.4825840000412427ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:49.958Z - Done responding to the client project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:49.958Z - Handled REQUEST_PROJECT_GRAPH. Handling time: 1. Response time: 1.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:49.961Z - [REQUEST]: Responding to the client. handleRunPreTasksExecution
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:49.961Z - Done responding to the client handleRunPreTasksExecution
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:49.961Z - Handled PRE_TASKS_EXECUTION. Handling time: 0. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:49.961Z - Time taken for 'preTasksExecution' 0.14329099998576567ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:49.995Z - Reusing in-memory cached project graph because no files changed.
+DEBUG nx::native::tasks::task_hasher: plan length: 7
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "7663861978715868291" (".gitignore") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "7663861978715868291" (".gitignore") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "7663861978715868291" (".gitignore") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "7663861978715868291" (".gitignore") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "1279001466002291556" ("nx.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*,bun.lock,package.json"}: Adding "9884660793125610946" ("bun.lock") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*,bun.lock,package.json"}: Adding "5686378173406479380" ("package.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*,bun.lock,package.json"}: Adding "9884660793125610946" ("bun.lock") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*,bun.lock,package.json"}: Adding "5686378173406479380" ("package.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "1279001466002291556" ("nx.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "7663861978715868291" (".gitignore") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "1279001466002291556" ("nx.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Hash Value: "10669657902268721697"
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*,bun.lock,package.json"}: Adding "12962989058573683505" ("tsconfig.base.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "1279001466002291556" ("nx.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*,bun.lock,package.json"}: Adding "15807073290729739744" ("tsconfig.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*,bun.lock,package.json"}: Hash Value: "9839167629387945914"
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*,bun.lock,package.json"}: Adding "12962989058573683505" ("tsconfig.base.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*,bun.lock,package.json"}: Adding "15807073290729739744" ("tsconfig.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*,bun.lock,package.json"}: Hash Value: "9839167629387945914"
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Hash Value: "10669657902268721697"
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "1279001466002291556" ("nx.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*,bun.lock,package.json"}: Adding "9884660793125610946" ("bun.lock") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*,bun.lock,package.json"}: Adding "5686378173406479380" ("package.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*"}: Adding "9884660793125610946" ("bun.lock") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*"}: Adding "5686378173406479380" ("package.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Hash Value: "10669657902268721697"
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Hash Value: "10669657902268721697"
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*,bun.lock,package.json"}: Adding "12962989058573683505" ("tsconfig.base.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*,bun.lock,package.json"}: Adding "15807073290729739744" ("tsconfig.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*,bun.lock,package.json"}: Hash Value: "9839167629387945914"
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*"}: Adding "12962989058573683505" ("tsconfig.base.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*"}: Adding "15807073290729739744" ("tsconfig.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*"}: Hash Value: "9839167629387945914"
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Hash Value: "10669657902268721697"
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.039Z - [REQUEST]: Responding to the client. handleHashTasks
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.039Z - Done responding to the client handleHashTasks
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.039Z - Handled HASH_TASKS. Handling time: 44. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.089Z - [REQUEST]: Responding to the client. handleGetEstimatedTaskTimings
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.089Z - Done responding to the client handleGetEstimatedTaskTimings
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.089Z - Handled GET_ESTIMATED_TASK_TIMINGS. Handling time: 1. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.442Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.493Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.556Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.620Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.620Z - Done responding to the client recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.620Z - Handled RECORD_OUTPUTS_HASH. Handling time: 27. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.621Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.657Z - Established a connection. Number of open connections: 5
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.658Z - Established a connection. Number of open connections: 6
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.658Z - Closed a connection. Number of open connections: 5
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.660Z - [REQUEST]: Client Request for Project Graph Received
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.660Z - Reusing in-memory cached project graph because no files changed.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.660Z - [REQUEST]: Responding to the client. project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.664Z - Time taken for 'total for creating and serializing project graph' 0.2573749999864958ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.677Z - Done responding to the client project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.677Z - Handled REQUEST_PROJECT_GRAPH. Handling time: 0. Response time: 17.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.681Z - [REQUEST]: Responding to the client. handleRunPreTasksExecution
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.681Z - Done responding to the client handleRunPreTasksExecution
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.681Z - Handled PRE_TASKS_EXECUTION. Handling time: 0. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.681Z - Time taken for 'preTasksExecution' 0.15425000002142042ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.687Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.699Z - Established a connection. Number of open connections: 6
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.701Z - Established a connection. Number of open connections: 7
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.701Z - Closed a connection. Number of open connections: 6
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.701Z - [REQUEST]: Client Request for Project Graph Received
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.701Z - Reusing in-memory cached project graph because no files changed.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.701Z - [REQUEST]: Responding to the client. project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.701Z - Time taken for 'total for creating and serializing project graph' 0.21954099996946752ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.710Z - Done responding to the client project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.710Z - Handled REQUEST_PROJECT_GRAPH. Handling time: 0. Response time: 9.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.714Z - [REQUEST]: Responding to the client. handleRunPreTasksExecution
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.714Z - Done responding to the client handleRunPreTasksExecution
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.714Z - Handled PRE_TASKS_EXECUTION. Handling time: 0. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.714Z - Time taken for 'preTasksExecution' 0.27804200001992285ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.722Z - Reusing in-memory cached project graph because no files changed.
+DEBUG nx::native::tasks::task_hasher: plan length: 1
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.725Z - [REQUEST]: Responding to the client. handleHashTasks
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.725Z - Done responding to the client handleHashTasks
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.725Z - Handled HASH_TASKS. Handling time: 4. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.740Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.752Z - Reusing in-memory cached project graph because no files changed.
+DEBUG nx::native::tasks::task_hasher: plan length: 3
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.754Z - [REQUEST]: Responding to the client. handleHashTasks
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.754Z - Done responding to the client handleHashTasks
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.754Z - Handled HASH_TASKS. Handling time: 2. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.785Z - [REQUEST]: Responding to the client. handleGetEstimatedTaskTimings
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.785Z - Done responding to the client handleGetEstimatedTaskTimings
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.785Z - Handled GET_ESTIMATED_TASK_TIMINGS. Handling time: 0. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.829Z - [REQUEST]: Responding to the client. handleGetEstimatedTaskTimings
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.829Z - Done responding to the client handleGetEstimatedTaskTimings
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:50.829Z - Handled GET_ESTIMATED_TASK_TIMINGS. Handling time: 2. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:51.580Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:51.736Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:51.819Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:51.829Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:51.829Z - Done responding to the client recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:51.829Z - Handled RECORD_OUTPUTS_HASH. Handling time: 0. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:51.834Z - [REQUEST]: Responding to the client. handleRecordTaskRuns
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:51.834Z - Done responding to the client handleRecordTaskRuns
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:51.834Z - Handled RECORD_TASK_RUNS. Handling time: 1. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:51.835Z - [REQUEST]: Responding to the client. handleGetFlakyTasks
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:51.835Z - Done responding to the client handleGetFlakyTasks
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:51.835Z - Handled GET_FLAKY_TASKS. Handling time: 0. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:51.840Z - [REQUEST]: Responding to the client. handleRunPostTasksExecution
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:51.840Z - Done responding to the client handleRunPostTasksExecution
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:51.840Z - Handled POST_TASKS_EXECUTION. Handling time: 0. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:51.840Z - Time taken for 'postTasksExecution' 0.22491700004320592ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:51.846Z - Closed a connection. Number of open connections: 5
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:51.854Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:51.854Z - Done responding to the client recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:51.854Z - Handled RECORD_OUTPUTS_HASH. Handling time: 5. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:51.880Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:51.950Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:52.010Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:52.091Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:52.223Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:52.279Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:52.336Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:52.354Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:52.354Z - Done responding to the client recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:52.354Z - Handled RECORD_OUTPUTS_HASH. Handling time: 8. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:52.449Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:52.524Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:52.649Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:52.700Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:52.787Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:52.924Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:52.981Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:53.039Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:53.063Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:53.063Z - Done responding to the client recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:53.063Z - Handled RECORD_OUTPUTS_HASH. Handling time: 8. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:53.127Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:53.178Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:53.229Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:53.281Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:53.336Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:53.430Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:53.484Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:53.537Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:53.654Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:53.716Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:53.782Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:53.834Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:53.900Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:53.968Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:54.020Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:54.086Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:54.174Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:54.235Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:54.290Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:54.354Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:54.433Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:54.493Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:54.550Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:54.630Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:54.688Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:54.751Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:54.804Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:54.859Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:54.921Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:54.979Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:55.011Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:55.011Z - Done responding to the client recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:55.011Z - Handled RECORD_OUTPUTS_HASH. Handling time: 24. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:55.099Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:55.099Z - Done responding to the client recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:55.099Z - Handled RECORD_OUTPUTS_HASH. Handling time: 1. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:55.101Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:55.106Z - [REQUEST]: Responding to the client. handleRecordTaskRuns
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:55.106Z - Done responding to the client handleRecordTaskRuns
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:55.106Z - Handled RECORD_TASK_RUNS. Handling time: 0. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:55.107Z - [REQUEST]: Responding to the client. handleGetFlakyTasks
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:55.107Z - Done responding to the client handleGetFlakyTasks
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:55.107Z - Handled GET_FLAKY_TASKS. Handling time: 0. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:55.111Z - [REQUEST]: Responding to the client. handleRunPostTasksExecution
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:55.111Z - Done responding to the client handleRunPostTasksExecution
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:55.112Z - Handled POST_TASKS_EXECUTION. Handling time: 0. Response time: 1.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:55.112Z - Time taken for 'postTasksExecution' 0.2313330000033602ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:55.120Z - Closed a connection. Number of open connections: 4
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:55.123Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:55.123Z - Done responding to the client recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:55.123Z - Handled RECORD_OUTPUTS_HASH. Handling time: 0. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:55.154Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:55.800Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:56.189Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:56.189Z - Done responding to the client recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:56.189Z - Handled RECORD_OUTPUTS_HASH. Handling time: 3. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:56.192Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:56.192Z - Done responding to the client recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:56.192Z - Handled RECORD_OUTPUTS_HASH. Handling time: 0. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:56.218Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:58.482Z - [REQUEST]: Responding to the client. handleRecordTaskRuns
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:58.482Z - Done responding to the client handleRecordTaskRuns
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:58.482Z - Handled RECORD_TASK_RUNS. Handling time: 0. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:58.483Z - [REQUEST]: Responding to the client. handleGetFlakyTasks
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:58.483Z - Done responding to the client handleGetFlakyTasks
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:58.483Z - Handled GET_FLAKY_TASKS. Handling time: 1. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:58.484Z - [REQUEST]: Responding to the client. handleRunPostTasksExecution
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:58.484Z - Done responding to the client handleRunPostTasksExecution
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:58.484Z - Handled POST_TASKS_EXECUTION. Handling time: 0. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:58.485Z - Time taken for 'postTasksExecution' 0.1191250000265427ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:32:58.487Z - Closed a connection. Number of open connections: 3
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:33:15.807Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:33:15.819Z - [WATCHER]: apps/web/vite.config.mts was modified
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:33:15.838Z - [REQUEST]: Responding to the client. File watch changed
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:33:15.838Z - Done responding to the client File watch changed
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:33:15.838Z - Handled FILE-WATCH-CHANGED. Handling time: 0. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:33:15.839Z - Time taken for 'changed-projects' 14.4794160000165ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:33:15.923Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:33:15.923Z - [REQUEST]: apps/web/vite.config.mts
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:33:15.923Z - [REQUEST]: 
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:33:15.929Z - Time taken for 'hash changed files from watcher' 3.0259169999626465ms
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 0.993625000002794
+Time for 'nx/core/project-json:createNodes' 11.663541999994777
+Time for 'nx/core/package-json:createNodes' 22.84450000000652
+Time for '@nx/js/typescript:createNodes' 37.37375000002794
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:33:15.999Z - Time taken for 'build-project-configs' 43.60712500003865ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:33:16.026Z - Time taken for '@nx/js/typescript:createDependencies' 34.14633400004823ms
+Time for 'build typescript dependencies' 0.2526250000228174
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:33:16.035Z - Wrote project graph cache to /Users/wanfeng/元气/0web3/uniswap源码/uniswap-frontend/uniswap-frontend/.nx/workspace-data/project-graph.json
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:33:16.035Z - [SYNC]: collect registered sync generators
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:33:16.036Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:33:16.036Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:33:16.036Z - Time taken for 'total execution time for createProjectGraph()' 48.4328749999986ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:33:26.848Z - Established a connection. Number of open connections: 4
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:33:26.849Z - [REQUEST]: Client Request for Project Graph Received
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:33:26.850Z - Reusing in-memory cached project graph because no files changed.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:33:26.850Z - [REQUEST]: Responding to the client. project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:33:26.850Z - Time taken for 'total for creating and serializing project graph' 0.3202910000109114ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:33:26.850Z - Closed a connection. Number of open connections: 3
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:33:26.851Z - Done responding to the client project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:33:26.851Z - Handled REQUEST_PROJECT_GRAPH. Handling time: 1. Response time: 1.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:33:26.859Z - [REQUEST]: Responding to the client. handleContextFileData
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:33:26.863Z - Done responding to the client handleContextFileData
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:33:26.863Z - Handled GET_CONTEXT_FILE_DATA. Handling time: 7. Response time: 4.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:33:26.872Z - Closed a connection. Number of open connections: 2
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:33:27.496Z - Closed a connection. Number of open connections: 1
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:33:27.497Z - Established a connection. Number of open connections: 2
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:33:27.497Z - Established a connection. Number of open connections: 3
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:33:27.497Z - Closed a connection. Number of open connections: 2
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:33:27.497Z - Established a connection. Number of open connections: 3
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:33:27.497Z - Closed a connection. Number of open connections: 2
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:33:27.498Z - [REQUEST]: Client Request for Project Graph Received
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:33:27.498Z - Reusing in-memory cached project graph because no files changed.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:33:27.498Z - [REQUEST]: Responding to the client. project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:33:27.498Z - Time taken for 'total for creating and serializing project graph' 0.19108299998333678ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:33:27.499Z - Done responding to the client project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:33:27.499Z - Handled REQUEST_PROJECT_GRAPH. Handling time: 0. Response time: 1.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:33:27.500Z - [REQUEST]: Client Request for Project Graph Received
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:33:27.500Z - Reusing in-memory cached project graph because no files changed.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:33:27.500Z - [REQUEST]: Responding to the client. project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:33:27.500Z - Time taken for 'total for creating and serializing project graph' 0.14566699997521937ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:33:27.501Z - Done responding to the client project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:33:27.501Z - Handled REQUEST_PROJECT_GRAPH. Handling time: 0. Response time: 1.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:33:27.502Z - Established a connection. Number of open connections: 3
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:24.620Z - Established a connection. Number of open connections: 4
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:24.621Z - Established a connection. Number of open connections: 5
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:24.621Z - Closed a connection. Number of open connections: 4
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:24.623Z - [REQUEST]: Client Request for Project Graph Received
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:24.623Z - Reusing in-memory cached project graph because no files changed.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:24.623Z - [REQUEST]: Responding to the client. project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:24.623Z - Time taken for 'total for creating and serializing project graph' 0.4659170000231825ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:24.625Z - Done responding to the client project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:24.625Z - Handled REQUEST_PROJECT_GRAPH. Handling time: 0. Response time: 2.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:24.628Z - [REQUEST]: Responding to the client. handleRunPreTasksExecution
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:24.628Z - Done responding to the client handleRunPreTasksExecution
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:24.628Z - Handled PRE_TASKS_EXECUTION. Handling time: 0. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:24.628Z - Time taken for 'preTasksExecution' 0.14024999999674037ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:24.655Z - Reusing in-memory cached project graph because no files changed.
+DEBUG nx::native::tasks::task_hasher: plan length: 7
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "7663861978715868291" (".gitignore") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "7663861978715868291" (".gitignore") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "7663861978715868291" (".gitignore") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "1279001466002291556" ("nx.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "1279001466002291556" ("nx.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "7663861978715868291" (".gitignore") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "7663861978715868291" (".gitignore") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "1279001466002291556" ("nx.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "1279001466002291556" ("nx.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*,bun.lock,package.json"}: Adding "9884660793125610946" ("bun.lock") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*,bun.lock,package.json"}: Adding "5686378173406479380" ("package.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Adding "1279001466002291556" ("nx.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Hash Value: "10669657902268721697"
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Hash Value: "10669657902268721697"
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Hash Value: "10669657902268721697"
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Hash Value: "10669657902268721697"
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*,bun.lock,package.json"}: Adding "12962989058573683505" ("tsconfig.base.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*,bun.lock,package.json"}: Adding "15807073290729739744" ("tsconfig.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*,bun.lock,package.json"}: Hash Value: "9839167629387945914"
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key="nx.json,.gitignore,.nxignore"}: Hash Value: "10669657902268721697"
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*,bun.lock,package.json"}: Adding "9884660793125610946" ("bun.lock") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*,bun.lock,package.json"}: Adding "5686378173406479380" ("package.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*"}: Adding "9884660793125610946" ("bun.lock") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*"}: Adding "5686378173406479380" ("package.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*,bun.lock,package.json"}: Adding "12962989058573683505" ("tsconfig.base.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*,bun.lock,package.json"}: Adding "15807073290729739744" ("tsconfig.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*,bun.lock,package.json"}: Hash Value: "9839167629387945914"
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*"}: Adding "12962989058573683505" ("tsconfig.base.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*"}: Adding "15807073290729739744" ("tsconfig.json") to hash
+DEBUG nx::native::tasks::hashers::hash_workspace_files: Hashing workspace fileset{cache_key=".github/actions/**/*.yml,.github/workflows/*.yml,tsconfig.base.json,tsconfig.json,bun.lock,package.json,.biome*,.eslint*,.depcheckrc*,.env*,!.env.defaults,metro.config.*,Gemfile*"}: Hash Value: "9839167629387945914"
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:24.698Z - [REQUEST]: Responding to the client. handleHashTasks
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:24.698Z - Done responding to the client handleHashTasks
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:24.698Z - Handled HASH_TASKS. Handling time: 43. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:24.738Z - [REQUEST]: Responding to the client. handleGetEstimatedTaskTimings
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:24.738Z - Done responding to the client handleGetEstimatedTaskTimings
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:24.738Z - Handled GET_ESTIMATED_TASK_TIMINGS. Handling time: 1. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:24.745Z - [REQUEST]: Responding to the client. outputsHashesMatch
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:24.745Z - Done responding to the client outputsHashesMatch
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:24.745Z - Handled OUTPUTS_HASHES_MATCH. Handling time: 3. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:24.751Z - [REQUEST]: Responding to the client. outputsHashesMatch
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:24.751Z - Done responding to the client outputsHashesMatch
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:24.751Z - Handled OUTPUTS_HASHES_MATCH. Handling time: 5. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:24.779Z - [REQUEST]: Responding to the client. outputsHashesMatch
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:24.779Z - Done responding to the client outputsHashesMatch
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:24.779Z - Handled OUTPUTS_HASHES_MATCH. Handling time: 0. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:24.781Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:24.781Z - Done responding to the client recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:24.781Z - Handled RECORD_OUTPUTS_HASH. Handling time: 1. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:24.795Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:24.795Z - Done responding to the client recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:24.795Z - Handled RECORD_OUTPUTS_HASH. Handling time: 13. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:24.842Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:24.842Z - Done responding to the client recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:24.842Z - Handled RECORD_OUTPUTS_HASH. Handling time: 0. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:24.857Z - [REQUEST]: Responding to the client. outputsHashesMatch
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:24.857Z - Done responding to the client outputsHashesMatch
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:24.857Z - Handled OUTPUTS_HASHES_MATCH. Handling time: 13. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:24.858Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:24.866Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:24.866Z - Done responding to the client recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:24.866Z - Handled RECORD_OUTPUTS_HASH. Handling time: 7. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:24.868Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:24.868Z - Done responding to the client recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:24.868Z - Handled RECORD_OUTPUTS_HASH. Handling time: 0. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:24.914Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:25.222Z - Established a connection. Number of open connections: 5
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:25.223Z - Closed a connection. Number of open connections: 4
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:25.224Z - Established a connection. Number of open connections: 5
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:25.225Z - [REQUEST]: Client Request for Project Graph Received
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:25.225Z - Reusing in-memory cached project graph because no files changed.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:25.225Z - [REQUEST]: Responding to the client. project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:25.225Z - Time taken for 'total for creating and serializing project graph' 0.26441599999088794ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:25.227Z - Done responding to the client project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:25.227Z - Handled REQUEST_PROJECT_GRAPH. Handling time: 0. Response time: 2.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:25.230Z - [REQUEST]: Responding to the client. handleRunPreTasksExecution
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:25.230Z - Done responding to the client handleRunPreTasksExecution
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:25.230Z - Handled PRE_TASKS_EXECUTION. Handling time: 0. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:25.230Z - Time taken for 'preTasksExecution' 0.12666599999647588ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:25.252Z - Reusing in-memory cached project graph because no files changed.
+DEBUG nx::native::tasks::task_hasher: plan length: 1
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:25.253Z - [REQUEST]: Responding to the client. handleHashTasks
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:25.254Z - Done responding to the client handleHashTasks
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:25.254Z - Handled HASH_TASKS. Handling time: 1. Response time: 1.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:25.298Z - [REQUEST]: Responding to the client. handleGetEstimatedTaskTimings
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:25.298Z - Done responding to the client handleGetEstimatedTaskTimings
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:25.298Z - Handled GET_ESTIMATED_TASK_TIMINGS. Handling time: 1. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:25.526Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:25.526Z - Done responding to the client recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:25.526Z - Handled RECORD_OUTPUTS_HASH. Handling time: 0. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:25.528Z - [REQUEST]: Responding to the client. handleRecordTaskRuns
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:25.528Z - Done responding to the client handleRecordTaskRuns
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:25.528Z - Handled RECORD_TASK_RUNS. Handling time: 0. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:25.528Z - [REQUEST]: Responding to the client. handleGetFlakyTasks
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:25.528Z - Done responding to the client handleGetFlakyTasks
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:25.528Z - Handled GET_FLAKY_TASKS. Handling time: 0. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:25.530Z - [REQUEST]: Responding to the client. handleRunPostTasksExecution
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:25.530Z - Done responding to the client handleRunPostTasksExecution
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:25.530Z - Handled POST_TASKS_EXECUTION. Handling time: 0. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:25.530Z - Time taken for 'postTasksExecution' 0.1182919999700971ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:25.532Z - Closed a connection. Number of open connections: 4
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:25.537Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:25.537Z - Done responding to the client recordOutputsHash
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:25.537Z - Handled RECORD_OUTPUTS_HASH. Handling time: 3. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:25.570Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:26.495Z - [WATCHER]: apps/web/public/rive/rive.wasm was modified
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:26.498Z - [REQUEST]: Responding to the client. File watch changed
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:26.498Z - Done responding to the client File watch changed
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:26.498Z - Handled FILE-WATCH-CHANGED. Handling time: 0. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:26.498Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:26.498Z - Time taken for 'changed-projects' 1.5536669999710284ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:26.600Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:26.600Z - [REQUEST]: apps/web/public/rive/rive.wasm
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:26.600Z - [REQUEST]: 
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:26.607Z - Time taken for 'hash changed files from watcher' 3.3589999999967404ms
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 1.0589579999796115
+Time for 'nx/core/project-json:createNodes' 10.260249999992084
+Time for 'nx/core/package-json:createNodes' 23.211125000030734
+Time for '@nx/js/typescript:createNodes' 35.55933400004869
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:26.675Z - Time taken for 'build-project-configs' 45.939540999999736ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:26.687Z - Time taken for '@nx/js/typescript:createDependencies' 17.496999999973923ms
+Time for 'build typescript dependencies' 0.013290999981109053
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:26.697Z - Wrote project graph cache to /Users/wanfeng/元气/0web3/uniswap源码/uniswap-frontend/uniswap-frontend/.nx/workspace-data/project-graph.json
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:26.698Z - [SYNC]: collect registered sync generators
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:26.698Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:26.699Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:26.699Z - Time taken for 'total execution time for createProjectGraph()' 28.55745800002478ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:37.509Z - Established a connection. Number of open connections: 5
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:37.516Z - [REQUEST]: Client Request for Project Graph Received
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:37.517Z - Reusing in-memory cached project graph because no files changed.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:37.517Z - [REQUEST]: Responding to the client. project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:37.519Z - Time taken for 'total for creating and serializing project graph' 1.2306250000256114ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:37.519Z - Closed a connection. Number of open connections: 4
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:37.526Z - Done responding to the client project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:37.526Z - Handled REQUEST_PROJECT_GRAPH. Handling time: 1. Response time: 9.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:37.554Z - [REQUEST]: Responding to the client. handleContextFileData
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:37.561Z - Done responding to the client handleContextFileData
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:37.561Z - Handled GET_CONTEXT_FILE_DATA. Handling time: 22. Response time: 7.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:37.577Z - Closed a connection. Number of open connections: 3
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:38.553Z - Closed a connection. Number of open connections: 2
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:38.558Z - Established a connection. Number of open connections: 3
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:38.559Z - Established a connection. Number of open connections: 4
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:38.559Z - Closed a connection. Number of open connections: 3
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:38.559Z - Closed a connection. Number of open connections: 2
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:38.559Z - Established a connection. Number of open connections: 3
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:38.560Z - [REQUEST]: Client Request for Project Graph Received
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:38.561Z - Reusing in-memory cached project graph because no files changed.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:38.562Z - [REQUEST]: Responding to the client. project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:38.563Z - Time taken for 'total for creating and serializing project graph' 1.0796250000130385ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:38.564Z - Done responding to the client project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:38.564Z - Handled REQUEST_PROJECT_GRAPH. Handling time: 2. Response time: 2.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:38.568Z - [REQUEST]: Client Request for Project Graph Received
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:38.569Z - Reusing in-memory cached project graph because no files changed.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:38.569Z - [REQUEST]: Responding to the client. project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:38.576Z - Time taken for 'total for creating and serializing project graph' 0.7785830000066198ms
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:38.578Z - Done responding to the client project-graph
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:38.578Z - Handled REQUEST_PROJECT_GRAPH. Handling time: 1. Response time: 9.
+[NX v21.3.11 Daemon Server] - 2025-12-15T04:34:38.580Z - Established a connection. Number of open connections: 4
